@@ -533,6 +533,41 @@ body[dir=rtl] .show-feats li::before{left:auto;right:0}
 </style>
 </head>
 <body id="top">
+<style id="cc-splash-css">
+/* CoveCore splash 2026-12-01: brand intro overlay on covecore-outdoor, desktop only (mobile: hidden, see media query + #cc-splash-js). Logo is dark navy on file, shown white via filter on the navy background. */
+.cc-splash{position:fixed;inset:0;background:#1e3a5f;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;transition:opacity .5s ease,visibility .5s}
+.cc-splash.out{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+.cc-splash img{width:min(320px,64vw);height:auto;display:block;filter:brightness(0) invert(1);animation:ccSplashLogo .8s cubic-bezier(.22,.61,.36,1) both}
+.cc-splash p{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(15px,2.4vw,21px);letter-spacing:.38em;text-indent:.38em;color:#dbe4ee;font-weight:500;white-space:nowrap;text-transform:uppercase;animation:ccSplashSlogan .8s ease .4s both}
+.cc-splash p.sub{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(11px,1.5vw,14px);letter-spacing:.28em;text-indent:.28em;color:#b8c7d8;font-weight:400;white-space:nowrap;text-transform:uppercase;animation:ccSplashSlogan .8s ease .6s both;margin-top:-18px}
+@keyframes ccSplashLogo{from{opacity:0;transform:scale(.94) translateY(8px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes ccSplashSlogan{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:767px){.cc-splash{display:none!important}}
+</style>
+<style>/* mv-fixed-btns */
+#mv-back-home{position:fixed;right:22px;bottom:78px;z-index:98;width:64px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #E5E7EB;box-shadow:0 4px 16px rgba(0,0,0,.14);display:grid;place-items:center;cursor:pointer;text-decoration:none}
+#mv-back-home img{max-width:52px;max-height:32px;display:block}
+#mv-back-top{position:fixed;right:22px;bottom:22px;z-index:98;width:44px;height:44px;border-radius:50%;background:#1D4ED8;color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility .3s}
+#mv-back-top.mv-show{opacity:1;visibility:visible;pointer-events:auto}
+@media(max-width:640px){#mv-back-home{width:56px;height:40px;right:14px;bottom:70px}#mv-back-top{right:14px;bottom:16px}}
+@media(prefers-reduced-motion:reduce){#mv-back-top{transition:none}}
+</style>
+</head>
+<body id="top">
+<!-- CoveCore splash 2026-12-01: desktop-only brand intro (logo + slogan + tagline), dismiss 1s after the entrance animation ends (5s safety cap), click to skip. -->
+<div class="cc-splash" id="ccSplash" role="presentation"><img src="./logo-covecore.png" alt="CoveCore"><p>Where Architecture Meets Nature</p><p class="sub">Family Gathering Outdoor BBQ Solution Provider</p></div>
+<script id="cc-splash-js">
+(function(){var sp=document.getElementById('ccSplash');if(!sp)return;
+var desktop=window.matchMedia?window.matchMedia('(min-width:768px)').matches:window.innerWidth>=768;
+var reduce=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)').matches:false;
+if(!desktop||reduce){sp.remove();return;}
+var done=false;function dismiss(){if(done)return;done=true;sp.classList.add('out');setTimeout(function(){if(sp.parentNode)sp.parentNode.removeChild(sp);},600);}
+var ps=sp.querySelectorAll('p');var p=ps.length?ps[ps.length-1]:null;
+function arm(){setTimeout(dismiss,1000);}
+if(p&&p.addEventListener){p.addEventListener('animationend',arm,{once:true});}
+setTimeout(dismiss,5000);sp.addEventListener('click',dismiss);})();
+</script>
+<noscript><style>.cc-splash{display:none!important}</style></noscript>
 <noscript><div style="padding:16px;background:#FFFFFF;color:#1F2937;text-align:center;font-size:14px"><strong>CoveCore Outdoor Kitchens &amp; Container Pools | ModuVilla</strong><br>Contact: dasleben@moduvilla.com | +86 185 6179 0765. <a href="https://moduvilla.com/covecore-outdoor?lang=en">English</a></div></noscript>
 
 <!-- Top Bar -->
