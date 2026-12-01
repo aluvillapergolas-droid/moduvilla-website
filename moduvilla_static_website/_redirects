@@ -1,0 +1,9 @@
+# moduvilla.com 301 redirects (Cloudflare Workers Static Assets _redirects).
+# The two general pergola detail pages were removed on 2026-11-30 (brand-pages
+# build, per user instruction: every product links to its series landing page).
+# Both URLs are in the live site's sitemap (2026-11-24), so redirect them to
+# the series landing pages instead of letting them 404 after launch.
+/products/pergola-4generation /pergola-4-series 301
+/products/pergola-4generation.html /pergola-4-series 301
+/products/pergola-4pro /pergola-4pro-series 301
+/products/pergola-4pro.html /pergola-4pro-series 301
