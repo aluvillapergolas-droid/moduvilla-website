@@ -378,7 +378,22 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/blog-container-pool-backyard-leisure?lang=ru"/>
   </url>
 
-  <!-- 13. 产品页：ModuVilla-Modular House -->
+  <!-- 13. 单篇 Blog：集装箱房屋（第一部分）：什么是集装箱房屋 -->
+  <url>
+    <loc>https://moduvilla.com/blog-container-homes-part-1</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/blog-container-homes-part-1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/blog-container-homes-part-1?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/blog-container-homes-part-1?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/blog-container-homes-part-1?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/blog-container-homes-part-1?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/blog-container-homes-part-1?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/blog-container-homes-part-1?lang=ru"/>
+  </url>
+
+  <!-- 14. 产品页：ModuVilla-Modular House -->
   <url>
     <loc>https://moduvilla.com/products/modular-house</loc>
     <lastmod>2026-11-24</lastmod>
@@ -393,7 +408,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/modular-house?lang=ru"/>
   </url>
 
-  <!-- 14. 产品页：ModuVilla-Triangle A-Frame House -->
+  <!-- 15. 产品页：ModuVilla-Triangle A-Frame House -->
   <url>
     <loc>https://moduvilla.com/products/triangle-a-frame-house</loc>
     <lastmod>2026-11-24</lastmod>
@@ -408,7 +423,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/triangle-a-frame-house?lang=ru"/>
   </url>
 
-  <!-- 15. 产品页：ModuVilla-Folding Expandable House -->
+  <!-- 16. 产品页：ModuVilla-Folding Expandable House -->
   <url>
     <loc>https://moduvilla.com/products/folding-expandable-house</loc>
     <lastmod>2026-11-24</lastmod>
@@ -423,7 +438,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/folding-expandable-house?lang=ru"/>
   </url>
 
-  <!-- 16. 产品页：ModuVilla-Container House -->
+  <!-- 17. 产品页：ModuVilla-Container House -->
   <url>
     <loc>https://moduvilla.com/products/container-house</loc>
     <lastmod>2026-11-24</lastmod>
@@ -438,7 +453,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/container-house?lang=ru"/>
   </url>
 
-  <!-- 17. 产品页：ModuVilla-Mobile Toilet Unit -->
+  <!-- 18. 产品页：ModuVilla-Mobile Toilet Unit -->
   <url>
     <loc>https://moduvilla.com/products/mobile-toilet</loc>
     <lastmod>2026-11-24</lastmod>
@@ -453,7 +468,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/mobile-toilet?lang=ru"/>
   </url>
 
-  <!-- 18. 产品页：ModuVilla-Wooden Cabin -->
+  <!-- 19. 产品页：ModuVilla-Wooden Cabin -->
   <url>
     <loc>https://moduvilla.com/products/wooden-cabin</loc>
     <lastmod>2026-11-24</lastmod>
@@ -468,11 +483,11 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/wooden-cabin?lang=ru"/>
   </url>
 
-  <!-- 19. 产品页：AluVilla-Pergola 4Generation -->
+  <!-- 20. 产品页：AluVilla-Pergola 4Generation -->
 
-  <!-- 20. 产品页：AluVilla-Pergola 4Pro -->
+  <!-- 21. 产品页：AluVilla-Pergola 4Pro -->
 
-  <!-- 21. 产品页：AluVilla-Pergola Smart Customization -->
+  <!-- 22. 产品页：AluVilla-Pergola Smart Customization -->
   <url>
     <loc>https://moduvilla.com/products/pergola-smart</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1578,7 +1593,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/roller-blind-4pro-max-electric-4x4?lang=ru"/>
   </url>
 
-  <!-- 22. 产品页：House Trailers -->
+  <!-- 23. 产品页：House Trailers -->
   <url>
     <loc>https://moduvilla.com/products/house-trailers</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1832,7 +1847,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/race-car-trailer-das?lang=ru"/>
   </url>
 
-  <!-- 23. 产品页：CoveCore-Outdoor Kitchen -->
+  <!-- 24. 产品页：CoveCore-Outdoor Kitchen -->
   <url>
     <loc>https://moduvilla.com/products/outdoor-kitchen</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1847,7 +1862,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/outdoor-kitchen?lang=ru"/>
   </url>
 
-  <!-- 24. 产品页：CoveCore-Container Pool -->
+  <!-- 25. 产品页：CoveCore-Container Pool -->
   <url>
     <loc>https://moduvilla.com/products/container-pool</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1862,7 +1877,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/products/container-pool?lang=ru"/>
   </url>
 
-  <!-- 25. 篷房/集装箱棚详情页：Container Shelter (TSU-3620C / TSU-3640C) -->
+  <!-- 26. 篷房/集装箱棚详情页：Container Shelter (TSU-3620C / TSU-3640C) -->
   <url>
     <loc>https://moduvilla.com/tents/container-shelter-tsu-3620c</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1877,7 +1892,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tents/container-shelter-tsu-3620c?lang=ru"/>
   </url>
 
-  <!-- 26. 篷房/集装箱棚详情页：Full Open-End Container Arch Canopy (SZ-3020 / SZ-3040 / SZ-4040) -->
+  <!-- 27. 篷房/集装箱棚详情页：Full Open-End Container Arch Canopy (SZ-3020 / SZ-3040 / SZ-4040) -->
   <url>
     <loc>https://moduvilla.com/tents/open-end-container-shelter-sz</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1892,7 +1907,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tents/open-end-container-shelter-sz?lang=ru"/>
   </url>
 
-  <!-- 27. 篷房/集装箱棚详情页：Double-Open Drive-Through Container Shelter (DS-4040 / DS-4060 / DS-5060) -->
+  <!-- 28. 篷房/集装箱棚详情页：Double-Open Drive-Through Container Shelter (DS-4040 / DS-4060 / DS-5060) -->
   <url>
     <loc>https://moduvilla.com/tents/double-open-drive-through-container-shelter-ds</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1907,7 +1922,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tents/double-open-drive-through-container-shelter-ds?lang=ru"/>
   </url>
 
-  <!-- 28. 篷房/集装箱棚详情页：Freestanding Arch Storage Tent (WS-3040 / WS-4060 / WS-5080) -->
+  <!-- 29. 篷房/集装箱棚详情页：Freestanding Arch Storage Tent (WS-3040 / WS-4060 / WS-5080) -->
   <url>
     <loc>https://moduvilla.com/tents/freestanding-arch-storage-tent-ws</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1922,7 +1937,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tents/freestanding-arch-storage-tent-ws?lang=ru"/>
   </url>
 
-  <!-- 29. 篷房/集装箱棚详情页：Straight-Wall Industrial Warehouse Tent (WS-ZQ4060 / WS-ZQ5080 / WS-ZQ60100) -->
+  <!-- 30. 篷房/集装箱棚详情页：Straight-Wall Industrial Warehouse Tent (WS-ZQ4060 / WS-ZQ5080 / WS-ZQ60100) -->
   <url>
     <loc>https://moduvilla.com/tents/straight-wall-industrial-warehouse-tent-ws-zq</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1937,7 +1952,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tents/straight-wall-industrial-warehouse-tent-ws-zq?lang=ru"/>
   </url>
 
-  <!-- 30. 篷房/集装箱棚详情页：Straight-Wall Arch-Roof Industrial Warehouse Tent (WS-ZH4080 / WS-ZH50100 / WS-ZH60120) -->
+  <!-- 31. 篷房/集装箱棚详情页：Straight-Wall Arch-Roof Industrial Warehouse Tent (WS-ZH4080 / WS-ZH50100 / WS-ZH60120) -->
   <url>
     <loc>https://moduvilla.com/tents/straight-wall-arch-roof-warehouse-tent-ws-zh</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1952,7 +1967,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tents/straight-wall-arch-roof-warehouse-tent-ws-zh?lang=ru"/>
   </url>
 
-  <!-- 31. 建材产品页：Aluminum Great Wall Fluted Cladding -->
+  <!-- 32. 建材产品页：Aluminum Great Wall Fluted Cladding -->
   <url>
     <loc>https://moduvilla.com/materials/aluminum-great-wall-cladding</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1967,7 +1982,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/materials/aluminum-great-wall-cladding?lang=ru"/>
   </url>
 
-  <!-- 32. 建材产品页：Brick-Grain Carved Insulated Wall Panel -->
+  <!-- 33. 建材产品页：Brick-Grain Carved Insulated Wall Panel -->
   <url>
     <loc>https://moduvilla.com/materials/brick-grain-insulated-wall-panel</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1982,7 +1997,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/materials/brick-grain-insulated-wall-panel?lang=ru"/>
   </url>
 
-  <!-- 33. 建材产品页：ASA Synthetic Resin Roof Tile -->
+  <!-- 34. 建材产品页：ASA Synthetic Resin Roof Tile -->
   <url>
     <loc>https://moduvilla.com/materials/asa-synthetic-resin-roof-tile</loc>
     <lastmod>2026-11-24</lastmod>
@@ -1997,7 +2012,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/materials/asa-synthetic-resin-roof-tile?lang=ru"/>
   </url>
 
-  <!-- 34. 建材产品页：WPC Great Wall Fluted Panel -->
+  <!-- 35. 建材产品页：WPC Great Wall Fluted Panel -->
   <url>
     <loc>https://moduvilla.com/materials/wpc-great-wall-fluted-panel</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2012,7 +2027,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/materials/wpc-great-wall-fluted-panel?lang=ru"/>
   </url>
 
-  <!-- 35. 建材产品页：108 Thermal Break Casement Window + Security Grille -->
+  <!-- 36. 建材产品页：108 Thermal Break Casement Window + Security Grille -->
   <url>
     <loc>https://moduvilla.com/materials/thermal-break-casement-window-grille</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2027,7 +2042,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/materials/thermal-break-casement-window-grille?lang=ru"/>
   </url>
 
-  <!-- 36. 建材产品页：80/85 Thermal Break Double Door + Built-In Blinds -->
+  <!-- 37. 建材产品页：80/85 Thermal Break Double Door + Built-In Blinds -->
   <url>
     <loc>https://moduvilla.com/materials/thermal-break-double-door-blinds</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2042,7 +2057,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/materials/thermal-break-double-door-blinds?lang=ru"/>
   </url>
 
-  <!-- 37. 热气球产品页：Tethered Passenger Sightseeing Hot Air Balloon (AX-7T) -->
+  <!-- 38. 热气球产品页：Tethered Passenger Sightseeing Hot Air Balloon (AX-7T) -->
   <url>
     <loc>https://moduvilla.com/tethered-passenger-hot-air-balloon</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2056,7 +2071,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/tethered-passenger-hot-air-balloon?lang=ru"/>
   </url>
-  <!-- 38. 热气球产品页：Free-Flight Passenger Sightseeing Hot Air Balloon (AX-7 Orange Classic) -->
+  <!-- 39. 热气球产品页：Free-Flight Passenger Sightseeing Hot Air Balloon (AX-7 Orange Classic) -->
   <url>
     <loc>https://moduvilla.com/free-flight-passenger-hot-air-balloon</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2070,7 +2085,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/free-flight-passenger-hot-air-balloon?lang=ru"/>
   </url>
-  <!-- 39. 热气球产品页：Rainbow Stripe Tethered Passenger Hot Air Balloon (AX-7T Scenic) -->
+  <!-- 40. 热气球产品页：Rainbow Stripe Tethered Passenger Hot Air Balloon (AX-7T Scenic) -->
   <url>
     <loc>https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2084,7 +2099,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/rainbow-stripe-tethered-hot-air-balloon?lang=ru"/>
   </url>
-  <!-- 40. 热气球产品页：Custom Themed Tethered Hot Air Balloon (AX-7T Hug U / Event & Brand) -->
+  <!-- 41. 热气球产品页：Custom Themed Tethered Hot Air Balloon (AX-7T Hug U / Event & Brand) -->
   <url>
     <loc>https://moduvilla.com/custom-themed-tethered-hot-air-balloon</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2098,7 +2113,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/custom-themed-tethered-hot-air-balloon?lang=ru"/>
   </url>
-  <!-- 41. 热气球产品页：Rainbow Diamond Passenger Sightseeing Hot Air Balloon (AX-7 Scenic) -->
+  <!-- 42. 热气球产品页：Rainbow Diamond Passenger Sightseeing Hot Air Balloon (AX-7 Scenic) -->
   <url>
     <loc>https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2112,7 +2127,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/rainbow-diamond-passenger-hot-air-balloon?lang=ru"/>
   </url>
-  <!-- 42. 热气球产品页：High-Capacity Free-Flight Passenger Hot Air Balloon (AX-9 / 12–16 Pax) -->
+  <!-- 43. 热气球产品页：High-Capacity Free-Flight Passenger Hot Air Balloon (AX-9 / 12–16 Pax) -->
   <url>
     <loc>https://moduvilla.com/high-capacity-passenger-hot-air-balloon</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2128,7 +2143,7 @@
   </url>
 
 
-  <!-- 43. 工程机械详情页：Tracked Dump Carrier / All-Terrain Crawler Dumper (LD-3T / LD-5T / LD-8T) -->
+  <!-- 44. 工程机械详情页：Tracked Dump Carrier / All-Terrain Crawler Dumper (LD-3T / LD-5T / LD-8T) -->
   <url>
     <loc>https://moduvilla.com/machinery/tracked-dump-carrier-ld3t-ld8t</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2143,7 +2158,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/machinery/tracked-dump-carrier-ld3t-ld8t?lang=ru"/>
   </url>
 
-  <!-- 44. 工程机械详情页：Ride-On Tracked Dump Truck / Corrugated Bed Crawler Dumper (LD-2T / LD-3T / LD-5T) -->
+  <!-- 45. 工程机械详情页：Ride-On Tracked Dump Truck / Corrugated Bed Crawler Dumper (LD-2T / LD-3T / LD-5T) -->
   <url>
     <loc>https://moduvilla.com/machinery/ride-on-tracked-dumper-ld2t-ld5t</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2158,7 +2173,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/machinery/ride-on-tracked-dumper-ld2t-ld5t?lang=ru"/>
   </url>
 
-  <!-- 45. 工程机械详情页：Modular Electric Crawler Chassis / Remote Heavy Tracked Platform (LD-150E / LD-300E / LD-500E) -->
+  <!-- 46. 工程机械详情页：Modular Electric Crawler Chassis / Remote Heavy Tracked Platform (LD-150E / LD-300E / LD-500E) -->
   <url>
     <loc>https://moduvilla.com/machinery/modular-electric-crawler-chassis-ld150e-ld500e</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2173,7 +2188,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/machinery/modular-electric-crawler-chassis-ld150e-ld500e?lang=ru"/>
   </url>
 
-  <!-- 46. 工程机械详情页：Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800) -->
+  <!-- 47. 工程机械详情页：Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800) -->
   <url>
     <loc>https://moduvilla.com/machinery/hydraulic-water-well-drilling-rig-qy500-qy800</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2188,7 +2203,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/machinery/hydraulic-water-well-drilling-rig-qy500-qy800?lang=ru"/>
   </url>
 
-  <!-- 47. 工程机械详情页：Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D) -->
+  <!-- 48. 工程机械详情页：Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D) -->
   <url>
     <loc>https://moduvilla.com/machinery/dth-rock-water-well-drilling-rig-fy1200</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2203,7 +2218,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/machinery/dth-rock-water-well-drilling-rig-fy1200?lang=ru"/>
   </url>
 
-  <!-- 48. 工程机械详情页：All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS) -->
+  <!-- 49. 工程机械详情页：All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS) -->
   <url>
     <loc>https://moduvilla.com/machinery/smart-hydraulic-core-drilling-rig-yd1800ds</loc>
     <lastmod>2026-11-24</lastmod>
@@ -2218,7 +2233,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/machinery/smart-hydraulic-core-drilling-rig-yd1800ds?lang=ru"/>
   </url>
 
-  <!-- 49. Request a Quote (new page, not in source sitemap) -->
+  <!-- 50. Request a Quote (new page, not in source sitemap) -->
   <url>
     <loc>https://moduvilla.com/moduvilla-trailers</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/moduvilla-trailers"/>
