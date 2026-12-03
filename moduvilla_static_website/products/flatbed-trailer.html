@@ -188,19 +188,19 @@ html,body{max-width:100%;overflow-x:hidden}
 .other-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .other-card{background:#fff;border:1px solid #e2e2e6;border-radius:14px;overflow:hidden;transition:all .2s;display:flex;flex-direction:column}
 .other-card:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.07)}
-.other-card img{width:100%;height:120px;object-fit:contain;background:#e4e4e7}
+.other-card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;background:#e4e4e7}
 .other-card div{padding:10px 12px;font-size:12px;font-weight:600;line-height:1.4}
 @media(max-width:1000px){.other-grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 <style id="fc-carousel-css">
 /* trailer-carousel (2026-11-26): 5 images + 1 video; scoped to .fc-carousel only */
 .fc-carousel{padding:10px}
-.fc-stage{position:relative;width:100%;aspect-ratio:4/3;background:#F3F4F6;border-radius:12px;overflow:hidden;touch-action:pan-y;outline:none}
+.fc-stage{position:relative;width:100%;aspect-ratio:1/1;background:#F3F4F6;border-radius:12px;overflow:hidden;touch-action:pan-y;outline:none}
 .fc-stage:focus-visible{outline:2px solid #1D4ED8;outline-offset:2px}
 .fc-slide{position:absolute;inset:0;display:none;background:#F3F4F6}
 .fc-slide.is-active{display:block}
-.fc-slide img{width:100%;height:100%;object-fit:contain;display:block}
-.fc-slide video{width:100%;height:100%;object-fit:contain;display:block;background:#111827}
+.fc-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.fc-slide video{width:100%;height:100%;object-fit:cover;display:block;background:#111827}
 .fc-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#E5E7EB;color:#6B7280;font-size:14px;font-weight:600;text-align:center;padding:12px}
 .fc-ph[hidden]{display:none}
 .fc-ph-hint{font-size:12px;font-weight:400;color:#9CA3AF}
@@ -210,8 +210,8 @@ html,body{max-width:100%;overflow-x:hidden}
 .fc-next{right:10px}
 .fc-count{position:absolute;right:10px;bottom:10px;background:rgba(17,24,39,.7);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;z-index:3;direction:ltr}
 .fc-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
-.fc-thumb{position:relative;flex:0 0 76px;height:57px;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;background:#E5E7EB;cursor:pointer}
-.fc-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.fc-thumb{position:relative;flex:0 0 76px;height:76px;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;background:#E5E7EB;cursor:pointer}
+.fc-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .fc-thumb.is-active{border-color:#1D4ED8}
 .fc-thumb .fc-ph{font-size:11px;gap:2px;padding:2px}
 .fc-thumb-video{display:flex;align-items:center;justify-content:center;gap:4px;background:#374151;color:#fff;font-size:12px;font-weight:600}
@@ -220,7 +220,7 @@ body[dir=rtl] .fc-prev{left:auto;right:10px}
 body[dir=rtl] .fc-next{right:auto;left:10px}
 body[dir=rtl] .fc-arrow{transform:translateY(-50%) scaleX(-1)}
 body[dir=rtl] .fc-count{right:auto;left:10px}
-@media(max-width:480px){.fc-thumb{flex-basis:56px;height:42px}.fc-arrow{width:30px;height:30px;font-size:18px}}
+@media(max-width:480px){.fc-thumb{flex-basis:56px;height:56px}.fc-arrow{width:30px;height:30px;font-size:18px}}
 </style>
 <style id="mv-footnav-css">
 /* mv-footnav-v5: 5-column footer (Contact / ModuVilla Houses / AluVilla Pergolas / CoveCore Outdoor / More Products) + brand-logo chips + enlarged centred brand block; copyright last. */
@@ -327,7 +327,7 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 <style id="mv-mobile-leftover-fix">
 /* mobile-leftover 2026-11-26: (1) shrink floating #mv-float buttons + bottom safe padding at <=480px; (2) fc thumbs fit at <=480/<=360px; (2b) materials showcase min-width:0; (3) honeypot children pinned to 1px; (4) pergolas table shrink + swipe hint at <=680px. Desktop unchanged. */
 @media(max-width:480px){#mv-float{right:6px!important}#mv-float .mv-float-btn{width:42px!important;height:42px!important}body{padding-bottom:84px!important}}
-@media(max-width:480px){.fc-thumb{flex-basis:50px;height:38px}.fc-thumbs{gap:6px}.fc-thumb-video{font-size:11px}}@media(max-width:360px){.fc-thumb{flex-basis:32px;height:26px}.fc-thumbs{gap:4px}.fc-thumb-video{flex-basis:44px;font-size:9px;gap:2px}.fc-thumb .fc-ph{font-size:9px}}
+@media(max-width:480px){.fc-thumb{flex-basis:50px;height:50px}.fc-thumbs{gap:6px}.fc-thumb-video{font-size:11px}}@media(max-width:360px){.fc-thumb{flex-basis:32px;height:32px}.fc-thumbs{gap:4px}.fc-thumb-video{flex-basis:44px;font-size:9px;gap:2px}.fc-thumb .fc-ph{font-size:9px}}
 </style>
 <style id="wa-scroll-css">
 /* wa-scroll 2026-11-26, mv-float-v6 2026-11-27: hide the floating contact widget until the page is scrolled past the hero. The hidden state is only ever added by #wa-scroll-js, so if JS fails the widget stays visible. */
