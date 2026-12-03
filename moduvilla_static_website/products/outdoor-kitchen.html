@@ -187,7 +187,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .other-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .other-card{background:#fff;border:1px solid #e2e2e6;border-radius:14px;overflow:hidden;transition:all .2s;display:flex;flex-direction:column}
 .other-card:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.07)}
-.other-card img{width:100%;height:120px;object-fit:cover;background:#e4e4e7}
+.other-card img{width:100%;height:120px;object-fit:contain;background:#e4e4e7}
 .other-card div{padding:10px 12px;font-size:12px;font-weight:600;line-height:1.4}
 @media(max-width:1000px){.other-grid{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -198,7 +198,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .fc-stage:focus-visible{outline:2px solid #1D4ED8;outline-offset:2px}
 .fc-slide{position:absolute;inset:0;display:none;background:#F3F4F6}
 .fc-slide.is-active{display:block}
-.fc-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.fc-slide img{width:100%;height:100%;object-fit:contain;display:block}
 .fc-slide video{width:100%;height:100%;object-fit:contain;display:block;background:#111827}
 .fc-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#E5E7EB;color:#6B7280;font-size:14px;font-weight:600;text-align:center;padding:12px}
 .fc-ph[hidden]{display:none}
@@ -210,7 +210,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .fc-count{position:absolute;right:10px;bottom:10px;background:rgba(17,24,39,.7);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;z-index:3;direction:ltr}
 .fc-thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
 .fc-thumb{position:relative;flex:0 0 76px;height:57px;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;background:#E5E7EB;cursor:pointer}
-.fc-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.fc-thumb img{width:100%;height:100%;object-fit:contain;display:block}
 .fc-thumb.is-active{border-color:#1D4ED8}
 .fc-thumb .fc-ph{font-size:11px;gap:2px;padding:2px}
 .fc-thumb-video{display:flex;align-items:center;justify-content:center;gap:4px;background:#374151;color:#fff;font-size:12px;font-weight:600}
