@@ -111,7 +111,7 @@ a{text-decoration:none;color:inherit}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:18px;overflow:hidden;cursor:pointer;transition:transform 0.25s ease,box-shadow 0.25s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(31,41,55,.08);border-color:#CBD5E1}
-.card img{width:100%;height:230px;object-fit:contain;display:block;background:#F3F4F6}
+.card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;background:#F3F4F6}
 .card-body{padding:16px 18px}
 .card-body h3{font-size:15px;line-height:1.4;color:#1F2937}
 .meta{font-size:12px;color:#4B5563;margin:6px 0 10px}
@@ -121,7 +121,7 @@ a{text-decoration:none;color:inherit}
 .fc{display:grid;grid-template-columns:1.1fr .9fr;gap:32px}
 /* mv-mobile-fc-fix */ .fc>*{min-width:0}.fg>*{min-width:0}.f select{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
 .fc-img{position:relative;border-radius:18px;overflow:hidden;min-height:500px;background:#F3F4F6;border:1px solid #E5E7EB}
-.fc-img img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.fc-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 
 .fc-badge{position:absolute;left:24px;bottom:24px;color:#1F2937;font-size:13px;line-height:1.6;z-index:3;background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);padding:14px 20px;border-radius:12px;border:1px solid #E5E7EB}
 .fc-badge .b-top{font-weight:800;font-size:15px;color:#1F2937;letter-spacing:0.05em}
@@ -148,7 +148,7 @@ a{text-decoration:none;color:inherit}
 .blog-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .blog-card{border:1px solid #E5E7EB;border-radius:14px;overflow:hidden;background:#FFFFFF;display:block;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;text-align:left}
 .blog-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,41,55,0.06);border-color:#CBD5E1}
-.blog-card img{width:100%;height:170px;object-fit:contain;display:block}
+.blog-card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block}
 
 /* 博客子网站跳转横幅/按钮样式 */
 .blog-center-link-bar{margin-top:30px;background:#111827;border-radius:14px;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
@@ -163,7 +163,7 @@ a{text-decoration:none;color:inherit}
 .blog-reader-content h3{font-size:24px;margin-bottom:12px;color:#1F2937}
 .blog-reader-content .reader-meta{font-size:12px;color:#4B5563;margin-bottom:20px}
 .blog-reader-content p{color:#1F2937;margin:14px 0;line-height:1.8}
-.blog-reader-content img{width:100%;max-height:400px;object-fit:contain;border-radius:10px;margin:16px 0}
+.blog-reader-content img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;border-radius:10px;margin:16px 0}
 
 /* 文章底部按钮操作栏 */
 .reader-footer-actions{display:flex;gap:12px;margin-top:32px;padding-top:20px;border-top:1px solid #E5E7EB;flex-wrap:wrap}
@@ -424,13 +424,13 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 .hb-copy{display:inline-flex;flex:0 0 auto}
 .hb-card{flex:0 0 auto;width:280px;margin-right:16px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;display:block}
 a.hb-card:hover{border-color:#CBD5E1;box-shadow:0 10px 22px rgba(31,41,55,.08)}
-.hb-card img{width:100%;height:180px;object-fit:contain;display:block;background:#F3F4F6}
+.hb-card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;background:#F3F4F6}
 .hb-card .model-ph{height:180px}
 .hb-cap{padding:12px 14px;font-size:14px;font-weight:600;line-height:1.4;color:#1F2937;text-align:center}
 .model-ph{display:grid;place-items:center;height:240px;background:#E5E7EB;color:#6B7280;font-size:13px;font-weight:600;text-align:center;padding:0 16px}
 .model-ph[hidden]{display:none}
 .hb-tst-card{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:18px;overflow:hidden}.hb-tst-track .hb-tst-card{flex:0 0 auto;width:360px;margin-right:16px}.hb-tst-track{animation-duration:60s}
-.hb-tst-media img{width:100%;height:200px;object-fit:contain;display:block;background:#F3F4F6}
+.hb-tst-media img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;background:#F3F4F6}
 .hb-tst-media .model-ph{height:200px}
 .hb-tst-body{padding:18px}
 .hb-tst-body .tst-stars{color:#F59E0B;font-size:15px;letter-spacing:2px;margin-bottom:10px}

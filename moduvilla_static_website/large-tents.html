@@ -55,7 +55,7 @@ a{text-decoration:none;color:inherit}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{background:#fff;border:1px solid #e2e2e6;border-radius:18px;overflow:hidden;cursor:pointer;transition:all .2s;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.08)}
-.card img{width:100%;height:230px;object-fit:contain;display:block;background:#e4e4e7}
+.card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;display:block;background:#e4e4e7}
 .card.image-missing::before{content:"Product Image Ready";display:grid;place-items:center;height:230px;background:linear-gradient(135deg,#eef0f3,#dfe3e8);color:#686b73;font-size:13px}
 .card-body{padding:16px 18px;display:flex;flex-direction:column;flex:1}
 .card-body h3{font-size:16px;line-height:1.4}
@@ -69,7 +69,7 @@ a{text-decoration:none;color:inherit}
 .fc{display:grid;grid-template-columns:1.1fr .9fr;gap:32px}
 /* mv-mobile-fc-fix */ .fc>*{min-width:0}.fg>*{min-width:0}.f select{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
 .fc-img{position:relative;border-radius:18px;overflow:hidden;min-height:460px;background:#2b333c}
-.fc-img img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.fc-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .fc-badge{position:absolute;left:24px;bottom:24px;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);padding:14px 20px;border-radius:12px;font-size:13px;line-height:1.6;color:#111}
 .form{background:#fff;border:1px solid #e2e2e6;border-radius:18px;padding:26px}
 .form h3{font-size:21px}
@@ -137,7 +137,7 @@ footer .logo{color:#fff;margin-bottom:10px}
 .mhead h3{font-size:18px;line-height:1.35}
 .mbody{padding:24px;display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;overflow-y:auto}
 .mleft{display:flex;flex-direction:column;gap:14px}
-.mleft img{width:100%;border-radius:12px;background:#e4e4e7;max-height:320px;object-fit:contain;border:1px solid #e2e2e6}
+.mleft img{width:100%;border-radius:12px;background:#e4e4e7;aspect-ratio:1/1;height:auto;object-fit:cover;border:1px solid #e2e2e6}
 .mactions{display:flex;flex-direction:column;gap:8px}
 .mactions a,.mactions button{text-align:center;width:100%}
 .spec-table-wrap{border:1px solid #e2e2e6;border-radius:12px;overflow:hidden;background:#fff}
