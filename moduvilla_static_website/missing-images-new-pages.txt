@@ -1,0 +1,75 @@
+Missing images for the 8 new product category pages (2026-11-25)
+Images do not exist yet — do NOT invent them; add the real files at the site root.
+Total: 56 files (1 hero + 6 card images per page).
+
+## Modular Prefab Homes (modular-prefab-homes.html)
+./modular-prefab-homes-hero.jpg
+./modular-prefab-homes-1.jpg
+./modular-prefab-homes-2.jpg
+./modular-prefab-homes-3.jpg
+./modular-prefab-homes-4.jpg
+./modular-prefab-homes-5.jpg
+./modular-prefab-homes-6.jpg
+
+## Folding Expandable Homes (folding-expandable-homes.html)
+./folding-expandable-homes-hero.jpg
+./folding-expandable-homes-1.jpg
+./folding-expandable-homes-2.jpg
+./folding-expandable-homes-3.jpg
+./folding-expandable-homes-4.jpg
+./folding-expandable-homes-5.jpg
+./folding-expandable-homes-6.jpg
+
+## Shipping Container Homes (shipping-container-homes.html)
+./shipping-container-homes-hero.jpg
+./shipping-container-homes-1.jpg
+./shipping-container-homes-2.jpg
+./shipping-container-homes-3.jpg
+./shipping-container-homes-4.jpg
+./shipping-container-homes-5.jpg
+./shipping-container-homes-6.jpg
+
+## A-Frame Triangle Homes (a-frame-triangle-homes.html)
+./a-frame-triangle-homes-hero.jpg
+./a-frame-triangle-homes-1.jpg
+./a-frame-triangle-homes-2.jpg
+./a-frame-triangle-homes-3.jpg
+./a-frame-triangle-homes-4.jpg
+./a-frame-triangle-homes-5.jpg
+./a-frame-triangle-homes-6.jpg
+
+## Wooden Prefab Cabins (wooden-prefab-cabins.html)
+./wooden-prefab-cabins-hero.jpg
+./wooden-prefab-cabins-1.jpg
+./wooden-prefab-cabins-2.jpg
+./wooden-prefab-cabins-3.jpg
+./wooden-prefab-cabins-4.jpg
+./wooden-prefab-cabins-5.jpg
+./wooden-prefab-cabins-6.jpg
+
+## Portable Mobile Toilets (portable-mobile-toilets.html)
+./portable-mobile-toilets-hero.jpg
+./portable-mobile-toilets-1.jpg
+./portable-mobile-toilets-2.jpg
+./portable-mobile-toilets-3.jpg
+./portable-mobile-toilets-4.jpg
+./portable-mobile-toilets-5.jpg
+./portable-mobile-toilets-6.jpg
+
+## Outdoor Kitchen Systems (outdoor-kitchen-systems.html)
+./outdoor-kitchen-systems-hero.jpg
+./outdoor-kitchen-systems-1.jpg
+./outdoor-kitchen-systems-2.jpg
+./outdoor-kitchen-systems-3.jpg
+./outdoor-kitchen-systems-4.jpg
+./outdoor-kitchen-systems-5.jpg
+./outdoor-kitchen-systems-6.jpg
+
+## Container Swimming Pools (container-swimming-pools.html)
+./container-swimming-pools-hero.jpg
+./container-swimming-pools-1.jpg
+./container-swimming-pools-2.jpg
+./container-swimming-pools-3.jpg
+./container-swimming-pools-4.jpg
+./container-swimming-pools-5.jpg
+./container-swimming-pools-6.jpg

@@ -1,0 +1,25 @@
+Missing image files — referenced in the source but NOT in the complete package
+(~/workspace/user/files/upload-ee519cd3.zip, 103 files: 49 HTML + sitemap.xml
++ 53 images in 7 subfolders).
+60 image files were copied flattened to the site root in this merged site (53 from the complete package + 7 pergola images supplied separately).
+All references are kept as-is in the merged pages; add these files at the
+site root before a Cloudflare Pages deploy, or those images will be broken.
+Count: 17 distinct filenames still missing.
+
+trailers-1.jpeg
+trailers-10.jpeg
+trailers-11.jpeg
+trailers-12.jpeg
+trailers-13.jpeg
+trailers-14.jpeg
+trailers-15.jpeg
+trailers-2.jpeg
+trailers-3.jpeg
+trailers-4.jpeg
+trailers-5.jpeg
+trailers-6.jpeg
+trailers-7.jpeg
+trailers-8.jpeg
+trailers-9.jpeg
+trailers-factory.jpeg
+trailers-hero.jpeg

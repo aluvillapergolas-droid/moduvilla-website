@@ -1,0 +1,92 @@
+# Folding expandable houses — missing media (updated 2026-11-26)
+# 12 models x 6 media files (5 images + 1 video) = 72 files, all placed in the site root.
+# [existing] = already listed before the carousel (hero/1/2, 3 per model).
+# [new] = added with the carousel (3/4/video, 3 per model).
+# Plus 12 listing card images used by folding-expandable-homes.html (unchanged).
+
+10ft-folding-expandable-house-hero.jpg — used by products/10ft-folding-expandable-house.html [existing]
+10ft-folding-expandable-house-1.jpg — used by products/10ft-folding-expandable-house.html [existing]
+10ft-folding-expandable-house-2.jpg — used by products/10ft-folding-expandable-house.html [existing]
+10ft-folding-expandable-house-3.jpg — used by products/10ft-folding-expandable-house.html (carousel slide 4) [new]
+10ft-folding-expandable-house-4.jpg — used by products/10ft-folding-expandable-house.html (carousel slide 5) [new]
+10ft-folding-expandable-house-video.mp4 — used by products/10ft-folding-expandable-house.html (carousel video slide) [new]
+13ft-folding-expandable-house-hero.jpg — used by products/13ft-folding-expandable-house.html [existing]
+13ft-folding-expandable-house-1.jpg — used by products/13ft-folding-expandable-house.html [existing]
+13ft-folding-expandable-house-2.jpg — used by products/13ft-folding-expandable-house.html [existing]
+13ft-folding-expandable-house-3.jpg — used by products/13ft-folding-expandable-house.html (carousel slide 4) [new]
+13ft-folding-expandable-house-4.jpg — used by products/13ft-folding-expandable-house.html (carousel slide 5) [new]
+13ft-folding-expandable-house-video.mp4 — used by products/13ft-folding-expandable-house.html (carousel video slide) [new]
+15ft-folding-expandable-house-hero.jpg — used by products/15ft-folding-expandable-house.html [existing]
+15ft-folding-expandable-house-1.jpg — used by products/15ft-folding-expandable-house.html [existing]
+15ft-folding-expandable-house-2.jpg — used by products/15ft-folding-expandable-house.html [existing]
+15ft-folding-expandable-house-3.jpg — used by products/15ft-folding-expandable-house.html (carousel slide 4) [new]
+15ft-folding-expandable-house-4.jpg — used by products/15ft-folding-expandable-house.html (carousel slide 5) [new]
+15ft-folding-expandable-house-video.mp4 — used by products/15ft-folding-expandable-house.html (carousel video slide) [new]
+15ft-folding-expandable-house-flat-hero.jpg — used by products/15ft-folding-expandable-house-flat.html [existing]
+15ft-folding-expandable-house-flat-1.jpg — used by products/15ft-folding-expandable-house-flat.html [existing]
+15ft-folding-expandable-house-flat-2.jpg — used by products/15ft-folding-expandable-house-flat.html [existing]
+15ft-folding-expandable-house-flat-3.jpg — used by products/15ft-folding-expandable-house-flat.html (carousel slide 4) [new]
+15ft-folding-expandable-house-flat-4.jpg — used by products/15ft-folding-expandable-house-flat.html (carousel slide 5) [new]
+15ft-folding-expandable-house-flat-video.mp4 — used by products/15ft-folding-expandable-house-flat.html (carousel video slide) [new]
+20ft-folding-expandable-house-hero.jpg — used by products/20ft-folding-expandable-house.html [existing]
+20ft-folding-expandable-house-1.jpg — used by products/20ft-folding-expandable-house.html [existing]
+20ft-folding-expandable-house-2.jpg — used by products/20ft-folding-expandable-house.html [existing]
+20ft-folding-expandable-house-3.jpg — used by products/20ft-folding-expandable-house.html (carousel slide 4) [new]
+20ft-folding-expandable-house-4.jpg — used by products/20ft-folding-expandable-house.html (carousel slide 5) [new]
+20ft-folding-expandable-house-video.mp4 — used by products/20ft-folding-expandable-house.html (carousel video slide) [new]
+20ft-folding-expandable-house-flat-a-hero.jpg — used by products/20ft-folding-expandable-house-flat-a.html [existing]
+20ft-folding-expandable-house-flat-a-1.jpg — used by products/20ft-folding-expandable-house-flat-a.html [existing]
+20ft-folding-expandable-house-flat-a-2.jpg — used by products/20ft-folding-expandable-house-flat-a.html [existing]
+20ft-folding-expandable-house-flat-a-3.jpg — used by products/20ft-folding-expandable-house-flat-a.html (carousel slide 4) [new]
+20ft-folding-expandable-house-flat-a-4.jpg — used by products/20ft-folding-expandable-house-flat-a.html (carousel slide 5) [new]
+20ft-folding-expandable-house-flat-a-video.mp4 — used by products/20ft-folding-expandable-house-flat-a.html (carousel video slide) [new]
+20ft-folding-expandable-house-flat-b-hero.jpg — used by products/20ft-folding-expandable-house-flat-b.html [existing]
+20ft-folding-expandable-house-flat-b-1.jpg — used by products/20ft-folding-expandable-house-flat-b.html [existing]
+20ft-folding-expandable-house-flat-b-2.jpg — used by products/20ft-folding-expandable-house-flat-b.html [existing]
+20ft-folding-expandable-house-flat-b-3.jpg — used by products/20ft-folding-expandable-house-flat-b.html (carousel slide 4) [new]
+20ft-folding-expandable-house-flat-b-4.jpg — used by products/20ft-folding-expandable-house-flat-b.html (carousel slide 5) [new]
+20ft-folding-expandable-house-flat-b-video.mp4 — used by products/20ft-folding-expandable-house-flat-b.html (carousel video slide) [new]
+20ft-folding-expandable-house-flat-pro-hero.jpg — used by products/20ft-folding-expandable-house-flat-pro.html [existing]
+20ft-folding-expandable-house-flat-pro-1.jpg — used by products/20ft-folding-expandable-house-flat-pro.html [existing]
+20ft-folding-expandable-house-flat-pro-2.jpg — used by products/20ft-folding-expandable-house-flat-pro.html [existing]
+20ft-folding-expandable-house-flat-pro-3.jpg — used by products/20ft-folding-expandable-house-flat-pro.html (carousel slide 4) [new]
+20ft-folding-expandable-house-flat-pro-4.jpg — used by products/20ft-folding-expandable-house-flat-pro.html (carousel slide 5) [new]
+20ft-folding-expandable-house-flat-pro-video.mp4 — used by products/20ft-folding-expandable-house-flat-pro.html (carousel video slide) [new]
+30ft-folding-expandable-house-hero.jpg — used by products/30ft-folding-expandable-house.html [existing]
+30ft-folding-expandable-house-1.jpg — used by products/30ft-folding-expandable-house.html [existing]
+30ft-folding-expandable-house-2.jpg — used by products/30ft-folding-expandable-house.html [existing]
+30ft-folding-expandable-house-3.jpg — used by products/30ft-folding-expandable-house.html (carousel slide 4) [new]
+30ft-folding-expandable-house-4.jpg — used by products/30ft-folding-expandable-house.html (carousel slide 5) [new]
+30ft-folding-expandable-house-video.mp4 — used by products/30ft-folding-expandable-house.html (carousel video slide) [new]
+30ft-folding-expandable-house-pro-hero.jpg — used by products/30ft-folding-expandable-house-pro.html [existing]
+30ft-folding-expandable-house-pro-1.jpg — used by products/30ft-folding-expandable-house-pro.html [existing]
+30ft-folding-expandable-house-pro-2.jpg — used by products/30ft-folding-expandable-house-pro.html [existing]
+30ft-folding-expandable-house-pro-3.jpg — used by products/30ft-folding-expandable-house-pro.html (carousel slide 4) [new]
+30ft-folding-expandable-house-pro-4.jpg — used by products/30ft-folding-expandable-house-pro.html (carousel slide 5) [new]
+30ft-folding-expandable-house-pro-video.mp4 — used by products/30ft-folding-expandable-house-pro.html (carousel video slide) [new]
+40ft-folding-expandable-house-hero.jpg — used by products/40ft-folding-expandable-house.html [existing]
+40ft-folding-expandable-house-1.jpg — used by products/40ft-folding-expandable-house.html [existing]
+40ft-folding-expandable-house-2.jpg — used by products/40ft-folding-expandable-house.html [existing]
+40ft-folding-expandable-house-3.jpg — used by products/40ft-folding-expandable-house.html (carousel slide 4) [new]
+40ft-folding-expandable-house-4.jpg — used by products/40ft-folding-expandable-house.html (carousel slide 5) [new]
+40ft-folding-expandable-house-video.mp4 — used by products/40ft-folding-expandable-house.html (carousel video slide) [new]
+40ft-folding-expandable-house-pro-hero.jpg — used by products/40ft-folding-expandable-house-pro.html [existing]
+40ft-folding-expandable-house-pro-1.jpg — used by products/40ft-folding-expandable-house-pro.html [existing]
+40ft-folding-expandable-house-pro-2.jpg — used by products/40ft-folding-expandable-house-pro.html [existing]
+40ft-folding-expandable-house-pro-3.jpg — used by products/40ft-folding-expandable-house-pro.html (carousel slide 4) [new]
+40ft-folding-expandable-house-pro-4.jpg — used by products/40ft-folding-expandable-house-pro.html (carousel slide 5) [new]
+40ft-folding-expandable-house-pro-video.mp4 — used by products/40ft-folding-expandable-house-pro.html (carousel video slide) [new]
+
+# Listing card images (folding-expandable-homes.html) — unchanged
+10ft-folding-expandable-house.jpg — used by folding-expandable-homes.html (listing card image)
+13ft-folding-expandable-house.jpg — used by folding-expandable-homes.html (listing card image)
+15ft-folding-expandable-house.jpg — used by folding-expandable-homes.html (listing card image)
+15ft-folding-expandable-house-flat.jpg — used by folding-expandable-homes.html (listing card image)
+20ft-folding-expandable-house.jpg — used by folding-expandable-homes.html (listing card image)
+20ft-folding-expandable-house-flat-a.jpg — used by folding-expandable-homes.html (listing card image)
+20ft-folding-expandable-house-flat-b.jpg — used by folding-expandable-homes.html (listing card image)
+20ft-folding-expandable-house-flat-pro.jpg — used by folding-expandable-homes.html (listing card image)
+30ft-folding-expandable-house.jpg — used by folding-expandable-homes.html (listing card image)
+30ft-folding-expandable-house-pro.jpg — used by folding-expandable-homes.html (listing card image)
+40ft-folding-expandable-house.jpg — used by folding-expandable-homes.html (listing card image)
+40ft-folding-expandable-house-pro.jpg — used by folding-expandable-homes.html (listing card image)

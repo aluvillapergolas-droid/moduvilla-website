@@ -1,0 +1,81 @@
+# Missing media — 11 original product (family) pages: carousel + specs move (2026-11-26)
+# 11 pages x 5 new files (4 images + 1 video) = 55 files, all placed in the site root.
+# [new] = added with the carousel. Slide 1 of each carousel reuses the page's existing
+# main image (already on disk, [existing], NOT listed as missing). No Base64 images.
+
+# products/modular-house.html — slide 1 reuses existing main image: product-modular-house-prefabricated-villa-moduvilla.jpg [existing]
+modular-house-1.jpg [new] — used by products/modular-house.html (carousel slide 2)
+modular-house-2.jpg [new] — used by products/modular-house.html (carousel slide 3)
+modular-house-3.jpg [new] — used by products/modular-house.html (carousel slide 4)
+modular-house-4.jpg [new] — used by products/modular-house.html (carousel slide 5)
+modular-house-video.mp4 [new] — used by products/modular-house.html (carousel video slide)
+
+# products/folding-expandable-house.html — slide 1 reuses existing main image: product-folding-expandable-container-house-prefab.jpg [existing]
+folding-expandable-house-1.jpg [new] — used by products/folding-expandable-house.html (carousel slide 2)
+folding-expandable-house-2.jpg [new] — used by products/folding-expandable-house.html (carousel slide 3)
+folding-expandable-house-3.jpg [new] — used by products/folding-expandable-house.html (carousel slide 4)
+folding-expandable-house-4.jpg [new] — used by products/folding-expandable-house.html (carousel slide 5)
+folding-expandable-house-video.mp4 [new] — used by products/folding-expandable-house.html (carousel video slide)
+
+# products/container-house.html — slide 1 reuses existing main image: product-standard-shipping-container-house-living.jpg [existing]
+container-house-1.jpg [new] — used by products/container-house.html (carousel slide 2)
+container-house-2.jpg [new] — used by products/container-house.html (carousel slide 3)
+container-house-3.jpg [new] — used by products/container-house.html (carousel slide 4)
+container-house-4.jpg [new] — used by products/container-house.html (carousel slide 5)
+container-house-video.mp4 [new] — used by products/container-house.html (carousel video slide)
+
+# products/triangle-a-frame-house.html — slide 1 reuses existing main image: product-triangle-a-frame-prefab-cabin-house.jpg [existing]
+triangle-a-frame-house-1.jpg [new] — used by products/triangle-a-frame-house.html (carousel slide 2)
+triangle-a-frame-house-2.jpg [new] — used by products/triangle-a-frame-house.html (carousel slide 3)
+triangle-a-frame-house-3.jpg [new] — used by products/triangle-a-frame-house.html (carousel slide 4)
+triangle-a-frame-house-4.jpg [new] — used by products/triangle-a-frame-house.html (carousel slide 5)
+triangle-a-frame-house-video.mp4 [new] — used by products/triangle-a-frame-house.html (carousel video slide)
+
+# products/wooden-cabin.html — slide 1 reuses existing main image: product-wooden-prefab-cabin-eco-resort-house.jpg [existing]
+wooden-cabin-1.jpg [new] — used by products/wooden-cabin.html (carousel slide 2)
+wooden-cabin-2.jpg [new] — used by products/wooden-cabin.html (carousel slide 3)
+wooden-cabin-3.jpg [new] — used by products/wooden-cabin.html (carousel slide 4)
+wooden-cabin-4.jpg [new] — used by products/wooden-cabin.html (carousel slide 5)
+wooden-cabin-video.mp4 [new] — used by products/wooden-cabin.html (carousel video slide)
+
+# products/mobile-toilet.html — slide 1 reuses existing main image: product-mobile-portable-sanitary-toilet-unit.jpg [existing]
+mobile-toilet-1.jpg [new] — used by products/mobile-toilet.html (carousel slide 2)
+mobile-toilet-2.jpg [new] — used by products/mobile-toilet.html (carousel slide 3)
+mobile-toilet-3.jpg [new] — used by products/mobile-toilet.html (carousel slide 4)
+mobile-toilet-4.jpg [new] — used by products/mobile-toilet.html (carousel slide 5)
+mobile-toilet-video.mp4 [new] — used by products/mobile-toilet.html (carousel video slide)
+
+# products/outdoor-kitchen.html — slide 1 reuses existing main image: product-covecore-stainless-steel-outdoor-kitchen-module.jpg [existing]
+outdoor-kitchen-1.jpg [new] — used by products/outdoor-kitchen.html (carousel slide 2)
+outdoor-kitchen-2.jpg [new] — used by products/outdoor-kitchen.html (carousel slide 3)
+outdoor-kitchen-3.jpg [new] — used by products/outdoor-kitchen.html (carousel slide 4)
+outdoor-kitchen-4.jpg [new] — used by products/outdoor-kitchen.html (carousel slide 5)
+outdoor-kitchen-video.mp4 [new] — used by products/outdoor-kitchen.html (carousel video slide)
+
+# products/container-pool.html — slide 1 reuses existing main image: product-covecore-modular-container-pool-leisure.jpg [existing]
+container-pool-1.jpg [new] — used by products/container-pool.html (carousel slide 2)
+container-pool-2.jpg [new] — used by products/container-pool.html (carousel slide 3)
+container-pool-3.jpg [new] — used by products/container-pool.html (carousel slide 4)
+container-pool-4.jpg [new] — used by products/container-pool.html (carousel slide 5)
+container-pool-video.mp4 [new] — used by products/container-pool.html (carousel video slide)
+
+# products/pergola-4generation.html — slide 1 reuses existing main image: product-aluvilla-aluminum-manual-louvered-pergola.jpg [existing]
+pergola-4generation-1.jpg [new] — used by products/pergola-4generation.html (carousel slide 2)
+pergola-4generation-2.jpg [new] — used by products/pergola-4generation.html (carousel slide 3)
+pergola-4generation-3.jpg [new] — used by products/pergola-4generation.html (carousel slide 4)
+pergola-4generation-4.jpg [new] — used by products/pergola-4generation.html (carousel slide 5)
+pergola-4generation-video.mp4 [new] — used by products/pergola-4generation.html (carousel video slide)
+
+# products/pergola-4pro.html — slide 1 reuses existing main image: product-aluvilla-motorized-smart-aluminum-pergola.jpg [existing]
+pergola-4pro-1.jpg [new] — used by products/pergola-4pro.html (carousel slide 2)
+pergola-4pro-2.jpg [new] — used by products/pergola-4pro.html (carousel slide 3)
+pergola-4pro-3.jpg [new] — used by products/pergola-4pro.html (carousel slide 4)
+pergola-4pro-4.jpg [new] — used by products/pergola-4pro.html (carousel slide 5)
+pergola-4pro-video.mp4 [new] — used by products/pergola-4pro.html (carousel video slide)
+
+# products/pergola-smart.html — slide 1 reuses existing main image: product-aluvilla-custom-luxury-outdoor-pergola-system.jpg [existing]
+pergola-smart-1.jpg [new] — used by products/pergola-smart.html (carousel slide 2)
+pergola-smart-2.jpg [new] — used by products/pergola-smart.html (carousel slide 3)
+pergola-smart-3.jpg [new] — used by products/pergola-smart.html (carousel slide 4)
+pergola-smart-4.jpg [new] — used by products/pergola-smart.html (carousel slide 5)
+pergola-smart-video.mp4 [new] — used by products/pergola-smart.html (carousel video slide)

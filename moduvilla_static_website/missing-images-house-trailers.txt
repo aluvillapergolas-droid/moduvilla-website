@@ -1,0 +1,11 @@
+# House Trailers — missing media added with the carousel (2026-11-26)
+# Page: products/house-trailers.html — 6 carousel media files (5 images + 1 video).
+# Slide 1 (product-galvanized-steel-chassis-house-trailer.jpg) already exists on disk
+# in the site root and is NOT listed here. Only the 5 [new] files below are missing.
+# All files are placed in the site root.
+
+house-trailers-1.jpg — used by products/house-trailers.html (carousel slide 2) [new]
+house-trailers-2.jpg — used by products/house-trailers.html (carousel slide 3) [new]
+house-trailers-3.jpg — used by products/house-trailers.html (carousel slide 4) [new]
+house-trailers-4.jpg — used by products/house-trailers.html (carousel slide 5) [new]
+house-trailers-video.mp4 — used by products/house-trailers.html (carousel video slide) [new]

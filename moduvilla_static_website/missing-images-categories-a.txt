@@ -1,0 +1,26 @@
+# missing-images-categories-a.txt — 4 个分类页主图轮播缺图 (2026-11-26, A 工)
+# slide 1 为各页现有横幅图(已在站根);以下 20 张为新增 slide 2-6,逐条核对磁盘均不存在。
+# 格式: <页 slug> <站根相对路径> [new]
+
+hot-air-balloons ./hot-air-balloons-hero-2.jpg [new]
+hot-air-balloons ./hot-air-balloons-hero-3.jpg [new]
+hot-air-balloons ./hot-air-balloons-hero-4.jpg [new]
+hot-air-balloons ./hot-air-balloons-hero-5.jpg [new]
+hot-air-balloons ./hot-air-balloons-hero-6.jpg [new]
+construction-machinery ./construction-machinery-hero-2.jpg [new]
+construction-machinery ./construction-machinery-hero-3.jpg [new]
+construction-machinery ./construction-machinery-hero-4.jpg [new]
+construction-machinery ./construction-machinery-hero-5.jpg [new]
+construction-machinery ./construction-machinery-hero-6.jpg [new]
+large-tents ./large-tents-hero-2.jpg [new]
+large-tents ./large-tents-hero-3.jpg [new]
+large-tents ./large-tents-hero-4.jpg [new]
+large-tents ./large-tents-hero-5.jpg [new]
+large-tents ./large-tents-hero-6.jpg [new]
+building-materials ./building-materials-hero-2.jpg [new]
+building-materials ./building-materials-hero-3.jpg [new]
+building-materials ./building-materials-hero-4.jpg [new]
+building-materials ./building-materials-hero-5.jpg [new]
+building-materials ./building-materials-hero-6.jpg [new]
+
+# 合计 20 条,全部 [new],磁盘核对:均不存在。
