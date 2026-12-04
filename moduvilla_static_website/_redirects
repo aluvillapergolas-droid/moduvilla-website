@@ -7,3 +7,15 @@
 /products/pergola-4generation.html /pergola-4-series 301
 /products/pergola-4pro /pergola-4pro-series 301
 /products/pergola-4pro.html /pergola-4pro-series 301
+
+# 2026-12-04: 4 old materials detail pages replaced by new spec-sheet models
+# (user decision: new models replace old ones, old pages removed entirely).
+# Redirects are a fallback for Google-indexed old URLs and external bookmarks.
+/materials/aluminum-great-wall-cladding /materials/aluminum-great-wall-panel-metal-fluted 301
+/materials/aluminum-great-wall-cladding.html /materials/aluminum-great-wall-panel-metal-fluted 301
+/materials/wpc-great-wall-fluted-panel /materials/wpc-fluted-wall-panel-indoor 301
+/materials/wpc-great-wall-fluted-panel.html /materials/wpc-fluted-wall-panel-indoor 301
+/materials/asa-synthetic-resin-roof-tile /materials/asa-synthetic-resin-tile-classic-s-wave 301
+/materials/asa-synthetic-resin-roof-tile.html /materials/asa-synthetic-resin-tile-classic-s-wave 301
+/materials/brick-grain-insulated-wall-panel /materials/metal-carved-panel-standard-red-brick 301
+/materials/brick-grain-insulated-wall-panel.html /materials/metal-carved-panel-standard-red-brick 301
