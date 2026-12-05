@@ -37,16 +37,16 @@ a{text-decoration:none;color:inherit}
 .mm{display:none;position:fixed;inset:0;background:rgba(17,17,20,.96);z-index:90;padding:80px 6%;flex-direction:column;gap:20px}
 .mm.open{display:flex}
 .mm a{color:#fff;font-size:22px;font-weight:700}
-.p-hero{background:linear-gradient(135deg,#111114,#232328);color:#fff;padding:52px 6%;border-bottom:1px solid #e2e2e6}
-.breadcrumb{font-size:12px;color:#d4d4d8;margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+.breadcrumb{padding:16px 6%;background:#F9FAFB;border-bottom:1px solid #E5E7EB;font-size:13px;color:#4B5563;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.p-info .hero-cta{margin-bottom:20px}
 .breadcrumb a:hover{color:#fff;text-decoration:underline}
-.p-hero h1{font-size:clamp(24px,3.2vw,40px);line-height:1.25;max-width:980px;margin-bottom:10px}
-.p-hero-meta{color:#e4e4e7;font-size:14px;margin-bottom:16px}
-.p-hero-sum{color:#f4f4f5;font-size:15px;max-width:880px;margin-bottom:24px}
+.p-info h1{font-size:clamp(24px,3.2vw,36px);line-height:1.25;margin:0 0 10px;color:#111827}
+.p-hero-meta{color:#4B5563;font-size:14px;margin-bottom:16px}
+.p-hero-sum{color:#374151;font-size:15px;margin-bottom:24px}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
 .hero-cta a,.hero-cta button{padding:11px 22px;border-radius:999px;font-size:12px;font-weight:600;cursor:pointer}
-.hero-cta .d{background:#fff;color:#111;border:none}
-.hero-cta .l{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.7)}
+.hero-cta .d{background:#1D4ED8;color:#fff;border:none}
+.hero-cta .l{background:#fff;color:#1F2937;border:1px solid #D1D5DB}
 .sec{padding:64px 6%;border-top:1px solid #e2e2e6;scroll-margin-top:80px}
 .sec.gray{background:#ededf0}
 .p-showcase{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:start}
@@ -348,23 +348,13 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
   <a href="javascript:void(0)" onclick="closeMobile()" style="font-size:16px;color:#a9a9b2" data-i="mm_close">✕ Close</a>
 </nav>
 
-<section class="p-hero">
-  <div class="breadcrumb">
+<div class="breadcrumb">
     <a href="../" onclick="return goPage(event,'../')" data-i="nav_home">Home</a>
     <span>/</span>
     <a href="../building-materials" onclick="return goPage(event,'../building-materials')" data-i="cat_materials">Building Materials</a>
     <span>/</span>
     <span id="bcTitle">Metal Carved Insulated Wall Panel — Aged Heritage Brick (MC-B02)</span>
   </div>
-  <h1 id="pTitle">Metal Carved Insulated Wall Panel — Aged Heritage Brick (MC-B02)</h1>
-  <div class="p-hero-meta" id="pMeta">MC-B02 | AZ150 0.3 mm | PU Core | 16/20/25/30 mm</div>
-  <p class="p-hero-sum" id="pSummary">Strong retro character with calm, muted tones; creates historic-district and Chinese / homestay-style facades. Suitable for Homestays, antique-style commercial streets, clubs, villas, landscape walls.</p>
-  <div class="hero-cta">
-    <a class="d" href="#quote-form" data-i="form_title">Request a Manufacturer Quotation</a>
-    <a class="l" id="heroWa" href="https://wa.me/8618561790765" target="_blank" rel="noopener noreferrer" data-i="whatsapp_us">WHATSAPP US</a>
-    <a class="l" href="../building-materials" onclick="return goPage(event,'../building-materials')" data-i="btn_back_cat">← Back to Building Materials</a>
-  </div>
-</section>
 
 <section class="sec gray">
   <div class="p-showcase">
@@ -411,7 +401,17 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
         </div>
       </div>
     </div>
-    <div class="kpi-grid" id="kpiGrid"></div>
+    <div class="p-info">
+      <h1 id="pTitle">Metal Carved Insulated Wall Panel — Aged Heritage Brick (MC-B02)</h1>
+      <div class="p-hero-meta" id="pMeta">MC-B02 | AZ150 0.3 mm | PU Core | 16/20/25/30 mm</div>
+      <p class="p-hero-sum" id="pSummary">Strong retro character with calm, muted tones; creates historic-district and Chinese / homestay-style facades. Suitable for Homestays, antique-style commercial streets, clubs, villas, landscape walls.</p>
+      <div class="hero-cta">
+    <a class="d" href="#quote-form" data-i="form_title">Request a Manufacturer Quotation</a>
+    <a class="l" id="heroWa" href="https://wa.me/8618561790765" target="_blank" rel="noopener noreferrer" data-i="whatsapp_us">WHATSAPP US</a>
+    <a class="l" href="../building-materials" onclick="return goPage(event,'../building-materials')" data-i="btn_back_cat">← Back to Building Materials</a>
+  </div>
+      <div class="kpi-grid" id="kpiGrid"></div>
+    </div>
   </div>
 </section>
 
