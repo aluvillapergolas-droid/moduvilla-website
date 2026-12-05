@@ -226,8 +226,19 @@ body[dir=rtl] .spec-table th{text-align:right;padding:8px 0 8px 10px}
 <style>
 /* tc-2026-11-30: Technology Center page */
 .svc-hero{padding-bottom:84px}
-.tc-doc-media{position:relative;background:#E5E7EB;height:180px;display:grid;place-items:center}
-.tc-doc-media img{width:100%;height:100%;object-fit:cover;display:block}
+.tc-doc-media{position:relative;background:#E5E7EB;height:180px;min-height:0;overflow:hidden;display:grid;place-items:center}
+.tc-doc-media img{width:100%;height:180px;object-fit:cover;display:block}
+/* tc-cert 6-col 2026-12-05: 证书区一行 6 张小卡（仅 #tc-cert，不动全站 .grid 与安装/产品文档区） */
+#tc-cert .grid{grid-template-columns:repeat(6,1fr);gap:12px}
+#tc-cert .svc-af-card{border-radius:12px;display:flex;flex-direction:column}
+#tc-cert .tc-doc-media{height:120px}
+#tc-cert .tc-doc-media img{height:120px}
+#tc-cert .svc-af-body{padding:12px;flex:1;display:flex;flex-direction:column}
+#tc-cert .svc-af-body h3{font-size:13px;margin-bottom:6px}
+#tc-cert .svc-af-body p{font-size:12px;line-height:1.5;margin-bottom:10px}
+#tc-cert .tc-req{margin-top:auto;align-self:flex-start;padding:7px 12px}
+@media(max-width:1000px){#tc-cert .grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){#tc-cert .grid{grid-template-columns:repeat(2,1fr)}}
 .tc-req{margin-top:14px}
 .tc-group{font-size:20px;color:#1e3a5f;text-align:center;margin:0 0 24px}
 .vid-media{position:relative;background:#E5E7EB}
@@ -446,7 +457,7 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
     <h2 data-i="tc_cert_t">Certification Documents</h2>
     <p data-i="tc_cert_sub">Certificate files for our products. Download any document below directly.</p>
   </div>
-  <div class="grid" style="max-width:1120px;margin:0 auto">
+  <div class="grid" style="max-width:1240px;margin:0 auto">
     <div class="svc-af-card">
       <div class="tc-doc-media"><img src="./certs/thumbs/saa-230072-plug-certificate.jpg" alt="SAA Certificate SAA230072 — Plug" loading="lazy"></div>
       <div class="svc-af-body">
