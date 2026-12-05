@@ -566,9 +566,9 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 
   <!-- 产品快捷按钮：轮播图下方 3 个产品按钮 -->
   <nav class="btnrow" aria-label="Choose a trailer series">
-    <a class="btn-card" href="./flatbed-trailers"><img id="btnImgFlatbed" src="./flatbed-trailer-hero.jpg" alt="Flatbed Trailers for sale — wholesale flatbed trailers" loading="lazy" decoding="async" width="600" height="338" onerror="this.remove()"><span class="btn-name" data-i="show_flatbed_name">Flatbed Trailers</span></a>
-    <a class="btn-card" href="./fence-utility-trailers"><img id="btnImgFence" src="./fence-utility-trailer-hero.jpg" alt="Fence Utility Trailers for sale — wholesale mesh-side utility trailers" loading="lazy" decoding="async" width="600" height="338" onerror="this.remove()"><span class="btn-name" data-i="show_fence_name">Fence Utility Trailers</span></a>
-    <a class="btn-card" href="./car-hauler-trailers"><img id="btnImgCar" src="./car-hauler-trailer-hero.jpg" alt="Car Hauler Trailers for sale — race car haulers, wholesale" loading="lazy" decoding="async" width="600" height="338" onerror="this.remove()"><span class="btn-name" data-i="show_car_name">Car Hauler Trailers</span></a>
+    <a class="btn-card" href="./flatbed-trailers"><span class="btn-name" data-i="show_flatbed_name">Flatbed Trailers</span></a>
+    <a class="btn-card" href="./fence-utility-trailers"><span class="btn-name" data-i="show_fence_name">Fence Utility Trailers</span></a>
+    <a class="btn-card" href="./car-hauler-trailers"><span class="btn-name" data-i="show_car_name">Car Hauler Trailers</span></a>
   </nav>
 
   <!-- 产品目录板块 -->
@@ -1691,9 +1691,6 @@ function setLang(l,opts){
     showImgFlatbed: D.show_flatbed_name || F.show_flatbed_name,
     showImgFence: D.show_fence_name || F.show_fence_name,
     showImgCar: D.show_car_name || F.show_car_name,
-    btnImgFlatbed: D.show_flatbed_name || F.show_flatbed_name,
-    btnImgFence: D.show_fence_name || F.show_fence_name,
-    btnImgCar: D.show_car_name || F.show_car_name
   };
   Object.keys(imgAlts).forEach(function(id){
     var el = G(id);
