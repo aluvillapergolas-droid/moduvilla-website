@@ -214,8 +214,8 @@ html,body{max-width:100%;overflow-x:hidden}
 .fc-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .fc-thumb.is-active{border-color:#1D4ED8}
 .fc-thumb .fc-ph{font-size:11px;gap:2px;padding:2px}
-.fc-thumb-video{display:flex;align-items:center;justify-content:center;gap:4px;background:#374151;color:#fff;font-size:12px;font-weight:600}
-.fc-thumb-video .fc-play{font-size:14px;line-height:1}
+.fc-thumb-video{background:#374151}
+.fc-thumb-video .fc-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;text-shadow:0 1px 5px rgba(0,0,0,.65);pointer-events:none}
 body[dir=rtl] .fc-prev{left:auto;right:10px}
 body[dir=rtl] .fc-next{right:auto;left:10px}
 body[dir=rtl] .fc-arrow{transform:translateY(-50%) scaleX(-1)}
@@ -422,7 +422,7 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
         <div class="fc-ph" hidden><span data-gal-label="gal_img_5">Image 5</span></div>
       </div>
       <div class="fc-slide" data-kind="video">
-        <video controls preload="metadata" playsinline aria-label="Fenced Flatbed Trailer — Video">
+        <video controls preload="metadata" playsinline poster="../fenced-flatbed-trailer-video-poster.jpg" aria-label="Fenced Flatbed Trailer — Video">
           <source src="../fenced-flatbed-trailer-video.mp4" type="video/mp4" onerror="fcVideoError(this)">
         </video>
         <div class="fc-ph" hidden><span data-gal-label="gal_video">Video</span><span class="fc-ph-hint" data-gal-label="gal_video_hint">Video coming soon</span></div>
@@ -437,7 +437,7 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
       <button type="button" class="fc-thumb" data-i="2" onclick="fcShow(2)" aria-label="Image 3"><img src="../fenced-flatbed-trailer-2.jpg" data-fallbacks='["/fenced-flatbed-trailer-2.jpg","../../fenced-flatbed-trailer-2.jpg","../fenced-flatbed-trailer-2.jpg"]' onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_3">Image 3</span></span></button>
       <button type="button" class="fc-thumb" data-i="3" onclick="fcShow(3)" aria-label="Image 4"><img src="../fenced-flatbed-trailer-3.jpg" data-fallbacks='["/fenced-flatbed-trailer-3.jpg","../../fenced-flatbed-trailer-3.jpg","../fenced-flatbed-trailer-3.jpg"]' onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_4">Image 4</span></span></button>
       <button type="button" class="fc-thumb" data-i="4" onclick="fcShow(4)" aria-label="Image 5"><img src="../fenced-flatbed-trailer-4.jpg" data-fallbacks='["/fenced-flatbed-trailer-4.jpg","../../fenced-flatbed-trailer-4.jpg","../fenced-flatbed-trailer-4.jpg"]' onerror="fcImgError(this)" alt="" loading="lazy"><span class="fc-ph" hidden><span data-gal-label="gal_img_5">Image 5</span></span></button>
-      <button type="button" class="fc-thumb fc-thumb-video" data-i="5" onclick="fcShow(5)" aria-label="Video"><span class="fc-play" aria-hidden="true">▶</span><span data-gal-label="gal_video">Video</span></button>
+      <button type="button" class="fc-thumb fc-thumb-video" data-i="5" onclick="fcShow(5)" aria-label="Video"><img src="../fenced-flatbed-trailer-video-poster.jpg" alt="Video"><span class="fc-play" aria-hidden="true">▶</span></button>
       </div>
     </div>
     <div class="p-info">
