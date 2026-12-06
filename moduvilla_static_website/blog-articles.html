@@ -58,7 +58,7 @@ a{text-decoration:none;color:inherit}
 .blog-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));gap:24px}
 .blog-card{border:1px solid #e2e2e6;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform 0.25s,box-shadow 0.25s;text-align:left}
 .blog-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,0.08)}
-.blog-card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;background:#e4e4e7}
+.blog-card img{width:100%;aspect-ratio:1/1;height:auto;object-fit:contain;background:#FFFFFF}
 .blog-group-title{font-size:22px;text-align:center;margin:48px 0 24px;color:#111}
 .blog-ph{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,#eef0f3,#dfe3e8);color:#686b73;font-size:13px;font-weight:600;text-align:center;padding:0 16px}
 .card-body{padding:20px;display:flex;flex-direction:column;flex-grow:1}
@@ -358,6 +358,40 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 var curLang = "en";
 
 var BLOG_ARTICLES = [
+  {
+    slug: "blog-container-homes-part-3",
+    img: "./blog-container-home-solar-office.jpg",
+    en: {
+      title: "Container Homes (Part 3): Costs and Budget Guide",
+      meta: "CONTAINER HOMES | GUIDE | MODUVILLA",
+      excerpt: "What does a container house cost in 2026? Real price ranges per square foot, 20FT vs 40FT prices, and a 5-step budget plan."
+    },
+    ar: {
+      title: "منازل الحاويات (الجزء 3): التكاليف ودليل الميزانية",
+      meta: "منازل الحاويات | دليل | MODUVILLA",
+      excerpt: "كم يكلف منزل الحاوية في عام 2026؟ نطاقات أسعار حقيقية لكل قدم مربعة، وأسعار 20FT مقابل 40FT، وخطة ميزانية من خمس خطوات."
+    },
+    es: {
+      title: "Casas Contenedor (Parte 3): Costes y Guía de Presupuesto",
+      meta: "CASAS CONTENEDOR | GUÍA | MODUVILLA",
+      excerpt: "¿Cuánto cuesta una casa contenedor en 2026? Rangos de precios reales por pie cuadrado, precios de 20FT frente a 40FT y un plan de presupuesto en 5 pasos."
+    },
+    de: {
+      title: "Containerhäuser (Teil 3): Kosten und Budgetratgeber",
+      meta: "CONTAINERHÄUSER | RATGEBER | MODUVILLA",
+      excerpt: "Was kostet ein Containerhaus 2026? Echte Preisspannen pro Quadratfuß, Preise von 20FT und 40FT und ein Budgetplan in 5 Schritten."
+    },
+    fr: {
+      title: "Maisons Conteneurs (Partie 3) : Coûts et Guide du Budget",
+      meta: "MAISONS CONTENEURS | GUIDE | MODUVILLA",
+      excerpt: "Combien coûte une maison conteneur en 2026 ? Fourchettes de prix réelles au pied carré, prix des 20FT et des 40FT, et un plan de budget en 5 étapes."
+    },
+    ru: {
+      title: "Дома из контейнеров (часть 3): стоимость и руководство по бюджету",
+      meta: "ДОМА ИЗ КОНТЕЙНЕРОВ | РУКОВОДСТВО | MODUVILLA",
+      excerpt: "Сколько стоит дом из контейнера в 2026 году? Реальные диапазоны цен за квадратный фут, цены 20FT и 40FT и пятишаговый план бюджета."
+    }
+  },
   {
     slug: "blog-container-homes-part-2",
     img: "./blog-container-home-beach.jpg",
