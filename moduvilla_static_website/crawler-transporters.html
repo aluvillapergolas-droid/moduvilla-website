@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/crawler-transporters?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/crawler-transporters?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/crawler-transporters">
-<script type="application/ld+json" id="ldjson">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Crawler Transporters | Construction Machinery | ModuVilla", "description": "All-terrain crawler transporters, 1.5–10 tons, with hydraulic tipping beds and rubber tracks for mountain roads, mud, farms, orchards and jobsites.", "inLanguage": "en", "url": "https://moduvilla.com/crawler-transporters", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "Product", "position": 1, "name": "Crawler Transporter 1.5T", "description": "Compact walk-behind crawler transporter with 1.5-ton payload, hydraulic tipping bed and 230 mm rubber tracks. Fits 1 m wide paths across mountain roads, mud and orchards.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/crawler-transporter-1-5t"}, {"@type": "Product", "position": 2, "name": "Crawler Transporter 2T", "description": "Ride-on crawler transporter with 2-ton payload, hydraulic tipping bed and 230 mm rubber tracks. Fits 1 m wide paths across mountain roads, mud and orchards.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/crawler-transporter-2t"}, {"@type": "Product", "position": 3, "name": "Crawler Transporter 3T", "description": "Ride-on crawler transporter with 3-ton payload, hydraulic tipping bed and 350 mm rubber tracks. Fits 1.6 m wide paths across mountain roads, mud and orchards.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/crawler-transporter-3t"}, {"@type": "Product", "position": 4, "name": "Crawler Transporter 5T", "description": "Ride-on crawler transporter with 5-ton payload, hydraulic tipping bed and 320 mm rubber tracks. Fits 1.8 m wide paths across mountain roads, mud and jobsites.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/crawler-transporter-5t"}, {"@type": "Product", "position": 5, "name": "Crawler Transporter 8T", "description": "Heavy-duty ride-on crawler transporter with 8-ton payload, hydraulic tipping bed and 400 mm rubber tracks for mountain roads, mud and demanding jobsites.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/crawler-transporter-8t"}, {"@type": "Product", "position": 6, "name": "Crawler Transporter 10T", "description": "Heavy-duty ride-on crawler transporter with 10-ton payload, hydraulic tipping bed and 400 mm rubber tracks for mountain roads, mud and demanding jobsites.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/crawler-transporter-10t"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Crawler Transporters | Construction Machinery | ModuVilla",
+  "description": "All-terrain crawler transporters, 1.5–10 tons, with hydraulic tipping beds and rubber tracks for mountain roads, mud, farms, orchards and jobsites.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/crawler-transporters"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -750,8 +759,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/crawler-transporters"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/crawler-transporters"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

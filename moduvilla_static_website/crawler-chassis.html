@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/crawler-chassis?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/crawler-chassis?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/crawler-chassis">
-<script type="application/ld+json" id="ldjson">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Crawler Chassis | Construction Machinery | ModuVilla", "description": "Crawler chassis for manure spreaders, rice transplanters, pile drivers, hydraulic drive units, large drilling rigs and transporters — steel or engineering rubber tracks, tonnage customizable to order.", "inLanguage": "en", "url": "https://moduvilla.com/crawler-chassis", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "Product", "position": 1, "name": "Manure Spreader Crawler Chassis", "description": "Crawler Chassis · Steel / Rubber Tracks · Custom Tonnage", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/manure-spreader-chassis"}, {"@type": "Product", "position": 2, "name": "Rice Transplanter Crawler Chassis", "description": "Crawler Chassis · Steel / Rubber Tracks · Custom Tonnage", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/rice-transplanter-chassis"}, {"@type": "Product", "position": 3, "name": "Pile Driver Crawler Chassis", "description": "Crawler Chassis · Steel / Rubber Tracks · Custom Tonnage", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/pile-driver-chassis"}, {"@type": "Product", "position": 4, "name": "Hydraulic Drive Crawler Chassis", "description": "Crawler Chassis · Steel / Rubber Tracks · Custom Tonnage", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/hydraulic-drive-chassis"}, {"@type": "Product", "position": 5, "name": "Large Drilling Rig Crawler Chassis", "description": "Crawler Chassis · Steel / Rubber Tracks · Custom Tonnage", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/large-drilling-rig-chassis"}, {"@type": "Product", "position": 6, "name": "Transporter Crawler Chassis", "description": "Crawler Chassis · Steel / Rubber Tracks · Custom Tonnage", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/machinery/transporter-chassis"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Crawler Chassis | Construction Machinery | ModuVilla",
+  "description": "Crawler chassis for manure spreaders, rice transplanters, pile drivers, hydraulic drive units, large drilling rigs and transporters — steel or engineering rubber tracks, tonnage customizable to order.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/crawler-chassis"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -738,8 +747,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/crawler-chassis"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/crawler-chassis"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

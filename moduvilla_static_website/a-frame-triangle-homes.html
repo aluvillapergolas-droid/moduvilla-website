@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/a-frame-triangle-homes?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/a-frame-triangle-homes?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/a-frame-triangle-homes">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"A-Frame Triangle Homes: Prefabricated A-Frame Cabins & Villas | YAODENIGUAN","description":"Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","inLanguage":"en","url":"https://moduvilla.com/a-frame-triangle-homes","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"A-Frame Cabin","description":"A-Frame Cabin. Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/a-frame-triangle-homes-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/a-frame-cabin"},{"@type":"Product","position":2,"name":"A-Frame Villa","description":"A-Frame Villa. Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/a-frame-triangle-homes-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/a-frame-villa"},{"@type":"Product","position":3,"name":"A-Frame Glamping Cabin","description":"A-Frame Glamping Cabin. Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/a-frame-triangle-homes-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/a-frame-glamping-cabin"},{"@type":"Product","position":4,"name":"A-Frame Resort Suite","description":"A-Frame Resort Suite. Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/a-frame-triangle-homes-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/a-frame-resort-suite"},{"@type":"Product","position":5,"name":"Custom-Size A-Frame House","description":"Custom-Size A-Frame House. Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/a-frame-triangle-homes-5.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/custom-size-a-frame-house"},{"@type":"Product","position":6,"name":"Loft-Layout A-Frame House","description":"Loft-Layout A-Frame House. Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/a-frame-triangle-homes-6.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/loft-layout-a-frame-house"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "A-Frame Triangle Homes: Prefabricated A-Frame Cabins & Villas | YAODENIGUAN",
+  "description": "Factory-direct A-frame triangle homes with customizable dimensions — engineered frame, weather-resistant cladding, glazing and loft options, 20–35 days lead time, MOQ 1 unit.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/a-frame-triangle-homes"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -739,8 +748,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/a-frame-triangle-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/a-frame-triangle-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

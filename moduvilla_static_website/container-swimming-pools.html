@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/container-swimming-pools?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/container-swimming-pools?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/container-swimming-pools">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Container Swimming Pools: 20FT & 40FT Shipping Container Pools | YAODENIGUAN","description":"Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","inLanguage":"en","url":"https://moduvilla.com/container-swimming-pools","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"20FT Container Pool","description":"20FT Container Pool. Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","image":"https://moduvilla.com/container-swimming-pools-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/20ft-container-pool"},{"@type":"Product","position":2,"name":"40FT Container Pool","description":"40FT Container Pool. Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","image":"https://moduvilla.com/container-swimming-pools-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/40ft-container-pool"},{"@type":"Product","position":3,"name":"Custom-Size Container Pool","description":"Custom-Size Container Pool. Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","image":"https://moduvilla.com/container-swimming-pools-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/custom-size-container-pool"},{"@type":"Product","position":4,"name":"Heated Container Pool","description":"Heated Container Pool. Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","image":"https://moduvilla.com/container-swimming-pools-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/heated-container-pool"},{"@type":"Product","position":5,"name":"Glass-Wall Container Pool","description":"Glass-Wall Container Pool. Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","image":"https://moduvilla.com/container-swimming-pools-5.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/glass-wall-container-pool"},{"@type":"Product","position":6,"name":"Container Pool with Steps & Filtration","description":"Container Pool with Steps & Filtration. Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.","image":"https://moduvilla.com/container-swimming-pools-6.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/container-pool-with-steps-filtration"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Container Swimming Pools: 20FT & 40FT Shipping Container Pools | YAODENIGUAN",
+  "description": "Factory-direct container swimming pools in 20FT, 40FT and custom sizes — steel container with waterproof lining, filter, pump, heater, steps and glass optional, 20–35 days lead time, MOQ 1 set.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/container-swimming-pools"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -740,8 +749,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/container-swimming-pools"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/container-swimming-pools"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

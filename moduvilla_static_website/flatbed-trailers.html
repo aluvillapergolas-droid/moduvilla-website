@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/flatbed-trailers?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/flatbed-trailers?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/flatbed-trailers">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Flatbed Trailers | Trailers | YAODENIGUAN","description":"20ft, 30ft and retractable 30–40ft flatbed trailers for general cargo, equipment and containers — dual and triple axles, 4,500–6,800 kg rated load.","inLanguage":"en","url":"https://moduvilla.com/flatbed-trailers","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"20ft Flatbed Trailer","description":"20ft · 4,500 kg | Dual Axle | MOQ: 1 unit","image":"https://moduvilla.com/flatbed-trailers-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/20ft-flatbed-trailer"},{"@type":"Product","position":2,"name":"30ft Flatbed Trailer","description":"30ft · 6,800 kg | Triple Axle | MOQ: 1 unit","image":"https://moduvilla.com/flatbed-trailers-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/30ft-flatbed-trailer"},{"@type":"Product","position":3,"name":"Retractable Flatbed Trailer","description":"30–40ft · 6,800 kg | Extendable Deck | MOQ: 1 unit","image":"https://moduvilla.com/flatbed-trailers-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/retractable-flatbed-trailer"},{"@type":"Product","position":4,"name":"Flatbed Trailer 4Pro","description":"Flatbed Trailer · 4Pro | Dual / Triple Axle | MOQ: 1 unit","image":"https://moduvilla.com/flatbed-trailers-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flatbed-trailer-4pro"},{"@type":"Product","position":5,"name":"Flatbed Trailer 4Pro+","description":"Flatbed Trailer · 4Pro+ | Dual / Triple Axle | MOQ: 1 unit","image":"https://moduvilla.com/flatbed-trailers-5.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flatbed-trailer-4pro-plus"},{"@type":"Product","position":6,"name":"Flatbed Trailer Basic","description":"Flatbed Trailer · Basic | Dual / Triple Axle | MOQ: 1 unit","image":"https://moduvilla.com/flatbed-trailers-6.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flatbed-trailer-basic"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Flatbed Trailers | Trailers | YAODENIGUAN",
+  "description": "20ft, 30ft and retractable 30–40ft flatbed trailers for general cargo, equipment and containers — dual and triple axles, 4,500–6,800 kg rated load.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/flatbed-trailers"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -740,8 +749,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/flatbed-trailers"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/flatbed-trailers"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

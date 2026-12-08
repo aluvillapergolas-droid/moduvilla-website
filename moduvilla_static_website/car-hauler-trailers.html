@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/car-hauler-trailers?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/car-hauler-trailers?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/car-hauler-trailers">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Car Hauler Trailers | Trailers | YAODENIGUAN","description":"Car hauler trailers for sports, race, classic and passenger cars — checker-plate aluminum deck, hydraulic/ramp loading, triple axle.","inLanguage":"en","url":"https://moduvilla.com/car-hauler-trailers","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Professional Race Car Trailer","description":"Checker-Plate Deck | Triple Axle · 4,500 kg | MOQ: 1 unit","image":"https://moduvilla.com/car-hauler-trailers-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/professional-race-car-trailer"},{"@type":"Product","position":2,"name":"Race Car Trailer 2Pro","description":"Car Hauler · 2Pro | Triple Axle · 4,500 kg (reference) | MOQ: 1 unit","image":"https://moduvilla.com/car-hauler-trailers-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/race-car-trailer-2pro"},{"@type":"Product","position":3,"name":"Race Car Trailer ModuVilla","description":"Car Hauler · ModuVilla | Triple Axle · 4,500 kg (reference) | MOQ: 1 unit","image":"https://moduvilla.com/car-hauler-trailers-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/race-car-trailer-moduvilla"},{"@type":"Product","position":4,"name":"Race Car Trailer DAS","description":"Car Hauler · DAS | Triple Axle · 4,500 kg (reference) | MOQ: 1 unit","image":"https://moduvilla.com/car-hauler-trailers-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/race-car-trailer-das"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Car Hauler Trailers | Trailers | YAODENIGUAN",
+  "description": "Car hauler trailers for sports, race, classic and passenger cars — checker-plate aluminum deck, hydraulic/ramp loading, triple axle.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/car-hauler-trailers"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -740,8 +749,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/car-hauler-trailers"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/car-hauler-trailers"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

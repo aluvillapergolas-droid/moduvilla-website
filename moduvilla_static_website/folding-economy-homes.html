@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/folding-economy-homes?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/folding-economy-homes?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/folding-economy-homes">
-<script type="application/ld+json" id="ldjson">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Economy Folding Homes | Folding Expandable Homes | YAODENIGUAN", "description": "Economy folding expandable homes in 4.5FT, 10FT, 13FT, 15FT and 20FT — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.", "inLanguage": "en", "url": "https://moduvilla.com/folding-economy-homes", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "Product", "position": 1, "name": "Economy Garden Storage House", "description": "Economy Garden Storage House. Factory-direct economy garden storage house — color steel tile + galvanized tube frame, 20–30 days lead time.", "image": "https://moduvilla.com/economy-garden-storage-house.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/economy-garden-storage-house"}, {"@type": "Product", "position": 2, "name": "10FT Economy Folding Expandable House", "description": "10FT Economy Folding Expandable House. Factory-direct Economy folding expandable house — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.", "image": "https://moduvilla.com/economy-10ft-folding-expandable-house.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/economy-10ft-folding-expandable-house"}, {"@type": "Product", "position": 3, "name": "13FT Economy Folding Expandable House", "description": "13FT Economy Folding Expandable House. Factory-direct Economy folding expandable house — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.", "image": "https://moduvilla.com/economy-13ft-folding-expandable-house.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/economy-13ft-folding-expandable-house"}, {"@type": "Product", "position": 4, "name": "15FT Economy Folding Expandable House", "description": "15FT Economy Folding Expandable House. Factory-direct Economy folding expandable house — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.", "image": "https://moduvilla.com/economy-15ft-folding-expandable-house.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/economy-15ft-folding-expandable-house"}, {"@type": "Product", "position": 5, "name": "20FT Economy Folding Expandable House", "description": "20FT Economy Folding Expandable House. Factory-direct Economy folding expandable house — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.", "image": "https://moduvilla.com/economy-20ft-folding-expandable-house.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/economy-20ft-folding-expandable-house"}, {"@type": "Product", "position": 6, "name": "Economy Folding Packing Box", "description": "Economy Folding Packing Box. Factory-direct Economy folding expandable house — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.", "image": "https://moduvilla.com/economy-folding-packing-box.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/economy-folding-packing-box"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Economy Folding Homes | Folding Expandable Homes | YAODENIGUAN",
+  "description": "Economy folding expandable homes in 4.5FT, 10FT, 13FT, 15FT and 20FT — galvanized steel tube frame, EPS 50mm insulation, 20–30 days lead time.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/folding-economy-homes"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -687,8 +696,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/folding-economy-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/folding-economy-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

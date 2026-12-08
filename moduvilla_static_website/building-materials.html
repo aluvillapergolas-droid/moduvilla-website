@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/building-materials?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/building-materials?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/building-materials">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Building Materials Supermarket: Aluminum Wall Panels, Insulated Brick Panels, ASA Roof Tiles, WPC & Thermal Doors/Windows | ModuVilla","description":"One-stop architectural & prefab building materials supply: 6063-T5 aluminum fluted panels, brick-grain PU insulated wall panels, ASA resin roof tiles, WPC wall panels, and thermal break windows & doors.","inLanguage":"en","url":"https://moduvilla.com/building-materials","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Thermal Break Doors & Windows","description":"Series 108 thermal break aluminum casement window with 304 stainless security mesh and built-in protective grille. 5+20A+5 double glazed tempered glass, 10-yr frame warranty. Series 80/85 thermal break aluminum double casement door with sealed hollow aluminum blinds (magnetic manual or motorized). 6063-T5 + PA66 GF25, 10-yr frame warranty.","image":"https://moduvilla.com/mat-thermal-windows.jpg","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/thermal-break-doors-windows"},{"@type":"Product","position":2,"name":"Resin Roof Tiles","description":"3-layer co-extruded ASA synthetic resin roof tiles (Type 880 & 1050). 2.0/2.5/3.0mm thickness, B1 fire rating, UV & corrosion resistant, 20-30 years lifespan.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/resin-roof-tiles"},{"@type":"Product","position":3,"name":"Great Wall Cladding","description":"6063-T5 extruded aluminum fluted wall cladding & grille panels. Fire Class A, waterproof, wood grain/powder/fluorocarbon finish, 3-5 days stock dispatch. Wood-plastic composite (WPC) fluted wall cladding panels WPC-GS160 & WPC-GS200. Waterproof, termite-proof, B1 fire rating, zero formaldehyde, 15+ years lifespan.","image":"https://moduvilla.com/mat-wpc-wall-panel.jpg","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/great-wall-cladding"},{"@type":"Product","position":4,"name":"Metal Carved Insulation Boards","description":"3-layer brick-grain metal carved insulated exterior cladding panel (JDH-ZW01). Aluzinc steel + rigid PU foam + aluminum foil backing, B1 fire rating.","image":"https://moduvilla.com/mat-sandwich-panel.jpg","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/metal-carved-insulation-boards"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Building Materials Supermarket: Aluminum Wall Panels, Insulated Brick Panels, ASA Roof Tiles, WPC & Thermal Doors/Windows | ModuVilla",
+  "description": "One-stop architectural & prefab building materials supply: 6063-T5 aluminum fluted panels, brick-grain PU insulated wall panels, ASA resin roof tiles, WPC wall panels, and thermal break windows & doors.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/building-materials"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -717,8 +726,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/building-materials"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/building-materials"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

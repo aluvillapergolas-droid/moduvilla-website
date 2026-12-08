@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/fence-utility-trailers?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/fence-utility-trailers?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/fence-utility-trailers">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Fence Utility Trailers | Trailers | YAODENIGUAN","description":"Fence utility trailers for motorcycles, equipment, bulk materials and livestock — the mesh fence folds or removes, so one trailer works as a fence trailer and a flatbed.","inLanguage":"en","url":"https://moduvilla.com/fence-utility-trailers","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Fence Dual-Purpose Trailer","description":"Fence & Flatbed | Dual Axle · 4,500 kg | MOQ: 1 unit","image":"https://moduvilla.com/fence-utility-trailers-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/fence-dual-purpose-trailer"},{"@type":"Product","position":2,"name":"Fenced Flatbed Trailer","description":"Folding Mesh Fence | Single Axle | MOQ: 1 unit","image":"https://moduvilla.com/fence-utility-trailers-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/fenced-flatbed-trailer"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Fence Utility Trailers | Trailers | YAODENIGUAN",
+  "description": "Fence utility trailers for motorcycles, equipment, bulk materials and livestock — the mesh fence folds or removes, so one trailer works as a fence trailer and a flatbed.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/fence-utility-trailers"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -740,8 +749,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/fence-utility-trailers"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/fence-utility-trailers"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

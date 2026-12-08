@@ -23,7 +23,16 @@
 <meta property="og:image" content="https://moduvilla.com/flat-pack-houses-hero-1.jpg">
 <meta id="seo-og-img-alt" property="og:image:alt" content="Flat-pack houses for wholesale and project buyers — folding packing-box structure with galvanized steel frame and 50mm E">
 <meta id="seo-og-locale" property="og:locale" content="en_US">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Flat-Pack Houses | Houses | YAODENIGUAN","description":"Flat-pack houses for wholesale and project buyers — folding packing-box structure with galvanized steel frame and 50mm EPS insulation, small transport volume. Factory direct, MOQ 4 units.","inLanguage":"en","url":"https://moduvilla.com/flat-pack-houses","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Flat-Pack House — Model A","description":"Flat-Pack House — Model A (10FT × 19FT, SKU MVHS-01-01-0001) — folding packing-box house with galvanized steel frame and 50mm EPS insulation, empty interior for flexible use.","image":"https://moduvilla.com/flat-pack-house-a.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flat-pack-house-a"},{"@type":"Product","position":2,"name":"Flat-Pack House — Model B","description":"Flat-Pack House — Model B (13FT × 19FT, SKU MVHS-01-02-0001) — folding packing-box house with galvanized steel frame and 50mm EPS insulation, empty interior for flexible use.","image":"https://moduvilla.com/flat-pack-house-b.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flat-pack-house-b"},{"@type":"Product","position":3,"name":"Flat-Pack House — Model A01","description":"Flat-Pack House — Model A01 (15FT × 19FT, SKU MVHS-01-07-0001) — folding packing-box house with galvanized steel frame and 50mm EPS insulation, empty interior for flexible use.","image":"https://moduvilla.com/flat-pack-house-a01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flat-pack-house-a01"},{"@type":"Product","position":4,"name":"Flat-Pack House — Model B01","description":"Flat-Pack House — Model B01 (20FT × 19FT, SKU MVHS-02-02-0001) — folding packing-box house with galvanized steel frame and 50mm EPS insulation, empty interior for flexible use.","image":"https://moduvilla.com/flat-pack-house-b01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/flat-pack-house-b01"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Flat-Pack Houses | Houses | YAODENIGUAN",
+  "description": "Flat-pack houses for wholesale and project buyers — folding packing-box structure with galvanized steel frame and 50mm EPS insulation, small transport volume. Factory direct, MOQ 4 units.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/flat-pack-houses"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -748,8 +757,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/flat-pack-houses"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/flat-pack-houses"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

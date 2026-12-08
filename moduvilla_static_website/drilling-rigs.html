@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/drilling-rigs?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/drilling-rigs?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/drilling-rigs">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Drilling Rigs | Construction Machinery | ModuVilla","description":"6 crawler drilling rigs for water wells, rock and core drilling — 300 m to 2000 m drilling depth, 95–350 mm boreholes, reverse circulation, DTH and smart core models.","inLanguage":"en","url":"https://moduvilla.com/drilling-rigs","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Crawler Full-Hydraulic Water Well & Geological Drilling Rig (QY-500 / QY-800)","description":"Self-propelled crawler full-hydraulic water well and geological exploration rig with diesel power, optional air compressor DTH drilling, 310m to 950m depth options, and phi 100-350mm boreholes across soil, rock, and pebble formations.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/machinery/hydraulic-water-well-drilling-rig-qy500-qy800"},{"@type":"Product","position":2,"name":"Crawler Full-Hydraulic DTH Rock & Water Well Drilling Rig (FY-1200 / FY-1200D)","description":"Dual pneumatic + hydraulic rock and water well drilling rig with screw air compressor DTH impact drilling, 500m to 1200m depth options, phi 100-350mm boreholes, and four heavy hydraulic stabilizing outriggers.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/machinery/dth-rock-water-well-drilling-rig-fy1200"},{"@type":"Product","position":3,"name":"All-Hydraulic Integrated Smart Core Drilling Rig (YD-1800DS)","description":"Deep-hole all-hydraulic smart core rig with dual pneumatic + mud circulation drilling, high-pressure mud pump, 650m to 2000m depth options, portal hydraulic mast, and automatic four-outrigger leveling.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/machinery/smart-hydraulic-core-drilling-rig-yd1800ds"},{"@type":"Product","position":4,"name":"Reverse Circulation Drilling Rig (T300)","description":"Crawler reverse circulation drilling rig (RC Series) with hydraulic top-drive rotary and feed, 300 m drilling depth, 95–165 mm boreholes, 92 kW engine, and 10 T machine weight for loose rock formations and bedrock.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/machinery/reverse-circulation-drilling-rig-t300"},{"@type":"Product","position":5,"name":"Reverse Circulation Drilling Rig (T400)","description":"Crawler reverse circulation drilling rig (RC Series) with hydraulic top-drive rotary and feed, 400 m drilling depth, 95–165 mm boreholes, 92 kW engine, and 10 T machine weight for loose rock formations and bedrock.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/machinery/reverse-circulation-drilling-rig-t400"},{"@type":"Product","position":6,"name":"Reverse Circulation Drilling Rig (T500)","description":"Crawler reverse circulation drilling rig (RC Series) with hydraulic top-drive rotary and feed, 500 m drilling depth, 95–165 mm boreholes, 92 kW engine, and 10 T machine weight for loose rock formations and bedrock.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/machinery/reverse-circulation-drilling-rig-t500"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Drilling Rigs | Construction Machinery | ModuVilla",
+  "description": "6 crawler drilling rigs for water wells, rock and core drilling — 300 m to 2000 m drilling depth, 95–350 mm boreholes, reverse circulation, DTH and smart core models.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/drilling-rigs"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -770,8 +779,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/drilling-rigs"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/drilling-rigs"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){
