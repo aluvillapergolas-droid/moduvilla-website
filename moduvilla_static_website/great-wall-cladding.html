@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/great-wall-cladding?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/great-wall-cladding?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/great-wall-cladding">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Great Wall Cladding | Building Materials | ModuVilla","description":"Great Wall cladding in 6 materials: WPC, bamboo-wood fiber, PVC eco-wood, co-extruded outdoor WPC, aluminum and PS foam / carbon crystal. Fire Class A / B1, moisture-proof, for indoor feature walls and outdoor facades — wholesale & project supply.","inLanguage":"en","url":"https://moduvilla.com/great-wall-cladding","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"WPC Fluted Wall Panel (Indoor, Hollow) — WP-W01","description":"Lightweight hollow WPC fluted wall panel for indoor feature walls — TV walls, bedheads, entryways and hotel corridors. Fast clip installation, sound-absorbing 3D relief, B1 fire rating and E0/E1 environmental grade.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/materials/wpc-fluted-wall-panel-indoor"},{"@type":"Product","position":2,"name":"Bamboo-Wood Fiber Solid Fluted Panel — WP-B02","description":"Solid bamboo-wood fiber fluted panel with a substantial feel and fine soft-touch finish for high-end residential feature walls and light-luxury commercial spaces. Tight joints, low formaldehyde, B1 fire rating and ENF/E0 grade.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/materials/bamboo-wood-fiber-solid-fluted-panel"},{"@type":"Product","position":3,"name":"PVC Eco-Wood Great Wall Panel — WP-P03","description":"Economical PVC eco-wood fluted panel — lightweight, fast to install and wood-look. For shop fronts, ceilings, partition walls, balconies and bulk project fit-out. B1 fire rating, E1 grade.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/materials/pvc-eco-wood-great-wall-panel"},{"@type":"Product","position":4,"name":"Co-extruded WPC Outdoor Wall Cladding — WP-O04","description":"Co-extruded WPC outdoor wall cladding with a UV protective surface layer — weatherproof, waterproof, mould- and termite-proof and salt-spray resistant. For villa exteriors, garden fences, landscape walls and coastal facades.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/materials/co-extruded-wpc-outdoor-wall-cladding"},{"@type":"Product","position":5,"name":"Aluminum Great Wall Panel (Metal Fluted Cladding) — WP-A05","description":"Aluminum Great Wall panel in 3003/6063 alloy — Class A non-combustible, zero formaldehyde and 100% recyclable. Fluorocarbon, powder or wood-grain finish for shopfronts, commercial curtain walls and high-end feature walls.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/materials/aluminum-great-wall-panel-metal-fluted"},{"@type":"Product","position":6,"name":"PS Foam / Carbon Crystal Solid Slat Panel — WP-S06","description":"Solid PS foam / carbon crystal slat panel with clean narrow-groove lines and a soft-touch finish for light-luxury feature walls, offices, clothing stores and modern minimalist spaces. B1 fire rating, E0/ENF grade.","brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com/materials/ps-foam-carbon-crystal-solid-slat-panel"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Great Wall Cladding | Building Materials | ModuVilla",
+  "description": "Great Wall cladding in 6 materials: WPC, bamboo-wood fiber, PVC eco-wood, co-extruded outdoor WPC, aluminum and PS foam / carbon crystal. Fire Class A / B1, moisture-proof, for indoor feature walls and outdoor facades — wholesale & project supply.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/great-wall-cladding"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -661,8 +670,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/great-wall-cladding"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/great-wall-cladding"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){
