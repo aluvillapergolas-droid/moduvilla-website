@@ -420,6 +420,20 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/blog-container-homes-part-3?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/blog-container-homes-part-3?lang=ru"/>
   </url>
+  <!-- 13d. 单篇 Blog：集装箱房屋（第四部分）：从定制到安装 -->
+  <url>
+    <loc>https://moduvilla.com/blog-container-homes-part-4</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moduvilla.com/blog-container-homes-part-4"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moduvilla.com/blog-container-homes-part-4?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moduvilla.com/blog-container-homes-part-4?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moduvilla.com/blog-container-homes-part-4?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://moduvilla.com/blog-container-homes-part-4?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moduvilla.com/blog-container-homes-part-4?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moduvilla.com/blog-container-homes-part-4?lang=ru"/>
+  </url>
 
   <!-- 14. 产品页：ModuVilla-Modular House -->
   <url>
