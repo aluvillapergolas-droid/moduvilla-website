@@ -19,3 +19,18 @@
 /materials/asa-synthetic-resin-roof-tile.html /materials/asa-synthetic-resin-tile-classic-s-wave 301
 /materials/brick-grain-insulated-wall-panel /materials/metal-carved-panel-standard-red-brick 301
 /materials/brick-grain-insulated-wall-panel.html /materials/metal-carved-panel-standard-red-brick 301
+
+# 2026-12-08: GSC 404 / crawled-not-indexed cleanup (checked 2026-12-08, user approved).
+# /trailers is the old category URL (footer now links to /moduvilla-trailers);
+# /tracked-dump-carrier-ld3t-ld8t moved under /machinery/ (old root URL 404s);
+# the two doubled-slug URLs came from a breadcrumb JSON-LD bug (fixed in the
+# 36 outdoor-kitchen 3pro / container-pool 1pro pages the same day);
+# the two .html URLs duplicate the clean canonical URLs.
+/trailers /moduvilla-trailers 301
+/trailers.html /moduvilla-trailers 301
+/tracked-dump-carrier-ld3t-ld8t /machinery/tracked-dump-carrier-ld3t-ld8t 301
+/tracked-dump-carrier-ld3t-ld8t.html /machinery/tracked-dump-carrier-ld3t-ld8t 301
+/products/container-pool-1pro-40ft-1pro-40ft /products/container-pool-1pro-40ft 301
+/products/outdoor-kitchen-3pro-s-island-3pro-s-island /products/outdoor-kitchen-3pro-s-island 301
+/products/container-pool-1pro-s-with-steps-filtration.html /products/container-pool-1pro-s-with-steps-filtration 301
+/products/standard-20ft-folding-expandable-house.html /products/standard-20ft-folding-expandable-house 301
