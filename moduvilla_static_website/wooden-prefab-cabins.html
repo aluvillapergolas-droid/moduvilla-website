@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/wooden-prefab-cabins?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/wooden-prefab-cabins?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/wooden-prefab-cabins">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Wooden Prefab Cabins: Timber & Wood-Finish Cabins | YAODENIGUAN","description":"Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","inLanguage":"en","url":"https://moduvilla.com/wooden-prefab-cabins","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Garden Retreat Wooden Cabin","description":"Garden Retreat Wooden Cabin. Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/wooden-prefab-cabins-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/garden-retreat-wooden-cabin"},{"@type":"Product","position":2,"name":"Lodge Wooden Cabin","description":"Lodge Wooden Cabin. Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/wooden-prefab-cabins-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/lodge-wooden-cabin"},{"@type":"Product","position":3,"name":"Vacation Home Wooden Cabin","description":"Vacation Home Wooden Cabin. Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/wooden-prefab-cabins-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/vacation-home-wooden-cabin"},{"@type":"Product","position":4,"name":"Custom-Size Wooden Cabin","description":"Custom-Size Wooden Cabin. Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/wooden-prefab-cabins-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/custom-size-wooden-cabin"},{"@type":"Product","position":5,"name":"Deck-Layout Wooden Cabin","description":"Deck-Layout Wooden Cabin. Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/wooden-prefab-cabins-5.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/deck-layout-wooden-cabin"},{"@type":"Product","position":6,"name":"Timber-Clad Wooden Cabin","description":"Timber-Clad Wooden Cabin. Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/wooden-prefab-cabins-6.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/timber-clad-wooden-cabin"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Wooden Prefab Cabins: Timber & Wood-Finish Cabins | YAODENIGUAN",
+  "description": "Factory-direct wooden prefab cabins with customizable sizes — timber and wood-grain cladding, insulated structure, doors, windows and deck options, 20–35 days lead time, MOQ 1 unit.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/wooden-prefab-cabins"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -739,8 +748,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/wooden-prefab-cabins"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/wooden-prefab-cabins"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

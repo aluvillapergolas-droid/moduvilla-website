@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/resin-roof-tiles?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/resin-roof-tiles?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/resin-roof-tiles">
-<script type="application/ld+json" id="ldjson">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Resin Roof Tiles | Building Materials | ModuVilla", "description": "6 resin roof tile styles: ASA classic S-wave, Chinese glazed, Spanish/Roman, UPVC trapezoidal, 4-layer premium ASA and flat sheets. 2.0–3.0 mm, B1 fire rating, 15–50 year lifespan.", "inLanguage": "en", "url": "https://moduvilla.com/resin-roof-tiles", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "Product", "position": 1, "name": "ASA Synthetic Resin Tile (Classic S-Wave) — RT-A01", "description": "ASA synthetic resin roof tile in a classic S-wave profile (RT-A01). 2.5/3.0 mm, 1050/960 mm, Class B1 fire rating, approx. 30-year structure life — for houses, villas and rural roof retrofits.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/materials/asa-synthetic-resin-tile-classic-s-wave"}, {"@type": "Product", "position": 2, "name": "Chinese-Style Glazed Resin Tile — RT-C02", "description": "Chinese-style glazed resin roof tile (RT-C02). 2.5/3.0 mm, 880/800 mm, Class B1 fire rating, 25–30 year structure life — for courtyard houses, pavilions and heritage-style projects.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/materials/chinese-style-glazed-resin-tile"}, {"@type": "Product", "position": 3, "name": "Spanish / Roman Resin Tile — RT-S03", "description": "Spanish / Roman resin roof tile (RT-S03). 2.3/2.5 mm, 880/1050 mm, Class B1 fire rating, 25–30 year structure life — for villas and European-style roofs.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/materials/spanish-roman-resin-tiles"}, {"@type": "Product", "position": 4, "name": "UPVC Trapezoidal Corrugated Sheet — RT-U04", "description": "UPVC trapezoidal corrugated roof sheet (RT-U04). 2.0/2.5/3.0 mm, widths 900/1130/1360 mm, Class B1 fire rating — for factories, warehouses and farms.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/materials/upvc-trapezoidal-corrugated-sheet"}, {"@type": "Product", "position": 5, "name": "4-Layer Co-extruded Premium ASA Tile — RT-P05", "description": "4-layer co-extruded premium ASA roof tile (RT-P05). 2.5/3.0 mm, 1050/960 mm, Class B1, 30–50 year structure life — for coastal and premium projects.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/materials/four-layer-co-extruded-premium-asa-tile"}, {"@type": "Product", "position": 6, "name": "Flat Resin Tile / Sheet — RT-F06", "description": "Flat resin roof tile / sheet (RT-F06). 2.0/2.5 mm, 1050/960 mm, Class B1 fire rating, 15–20 year life — for retrofits, canopies and cladding.", "brand": {"@type": "Brand", "name": "ModuVilla"}, "url": "https://moduvilla.com/materials/flat-resin-tile-sheet"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Resin Roof Tiles | Building Materials | ModuVilla",
+  "description": "6 resin roof tile styles: ASA classic S-wave, Chinese glazed, Spanish/Roman, UPVC trapezoidal, 4-layer premium ASA and flat sheets. 2.0–3.0 mm, B1 fire rating, 15–50 year lifespan.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/resin-roof-tiles"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -659,8 +668,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"ModuVilla"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/resin-roof-tiles"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/resin-roof-tiles"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

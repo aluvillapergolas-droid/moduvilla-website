@@ -23,7 +23,16 @@
 <meta property="og:image" content="https://moduvilla.com/z-folding-houses-hero-1.jpg">
 <meta id="seo-og-img-alt" property="og:image:alt" content="Z-fold folding houses for wholesale and project buyers — folding expandable structure with galvanized steel frame and EP">
 <meta id="seo-og-locale" property="og:locale" content="en_US">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Z-Fold Folding Houses | Houses | YAODENIGUAN","description":"Z-fold folding houses for wholesale and project buyers — folding expandable structure with galvanized steel frame and EPS insulation, fast on-site setup. Factory direct, MOQ from 1 unit.","inLanguage":"en","url":"https://moduvilla.com/z-folding-houses","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Z-Fold Folding House — Model A","description":"Z-Fold Folding House — Model A (10FT × 19FT, SKU MVHA-01-01-0001) with galvanized steel frame and EPS insulation panel. Folding expandable structure for fast on-site setup.","image":"https://moduvilla.com/z-folding-house-a.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/z-folding-house-a"},{"@type":"Product","position":2,"name":"Z-Fold Folding House — Model B","description":"Z-Fold Folding House — Model B (20FT × 19FT, SKU MVH-02-02-0001S) with galvanized steel frame and EPS insulation panel. Folding expandable structure for fast on-site setup.","image":"https://moduvilla.com/z-folding-house-b.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/z-folding-house-b"},{"@type":"Product","position":3,"name":"Z-Fold Folding House — Model A01","description":"Z-Fold Folding House — Model A01 (30FT × 19FT, SKU MVH-02-03-0001S) with galvanized steel frame and EPS insulation panel. Folding expandable structure for fast on-site setup.","image":"https://moduvilla.com/z-folding-house-a01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/z-folding-house-a01"},{"@type":"Product","position":4,"name":"Z-Fold Folding House — Model B01","description":"Z-Fold Folding House — Model B01 (40FT × 19FT, SKU MVH-02-04-0001) with galvanized steel frame and EPS insulation panel. Folding expandable structure for fast on-site setup.","image":"https://moduvilla.com/z-folding-house-b01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/z-folding-house-b01"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Z-Fold Folding Houses | Houses | YAODENIGUAN",
+  "description": "Z-fold folding houses for wholesale and project buyers — folding expandable structure with galvanized steel frame and EPS insulation, fast on-site setup. Factory direct, MOQ from 1 unit.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/z-folding-houses"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -748,8 +757,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/z-folding-houses"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/z-folding-houses"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

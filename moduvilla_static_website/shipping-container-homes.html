@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/shipping-container-homes?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/shipping-container-homes?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/shipping-container-homes">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Shipping Container Homes: 20FT & 40FT Container Houses | YAODENIGUAN","description":"Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","inLanguage":"en","url":"https://moduvilla.com/shipping-container-homes","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"20FT Container House","description":"20FT Container House. Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/shipping-container-homes-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/20ft-container-house"},{"@type":"Product","position":2,"name":"40FT Container House","description":"40FT Container House. Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/shipping-container-homes-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/40ft-container-house"},{"@type":"Product","position":3,"name":"Custom-Size Container House","description":"Custom-Size Container House. Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/shipping-container-homes-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/custom-size-container-house"},{"@type":"Product","position":4,"name":"Steel Container House","description":"Steel Container House. Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/shipping-container-homes-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/steel-container-house"},{"@type":"Product","position":5,"name":"Aluminum-Clad Container House","description":"Aluminum-Clad Container House. Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/shipping-container-homes-5.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/aluminum-clad-container-house"},{"@type":"Product","position":6,"name":"Wood-Finish Container House","description":"Wood-Finish Container House. Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/shipping-container-homes-6.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/wood-finish-container-house"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Shipping Container Homes: 20FT & 40FT Container Houses | YAODENIGUAN",
+  "description": "Factory-direct shipping container homes in 20FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/shipping-container-homes"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -739,8 +748,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/shipping-container-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/shipping-container-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){
