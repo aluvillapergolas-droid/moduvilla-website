@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/pergola-4s-pro-series?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/pergola-4s-pro-series?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/pergola-4s-pro-series">
-<script type="application/ld+json" id="ldjson">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Pergola 4S Pro — AluVilla Flagship Smart Pergola | YAODENIGUAN", "description": "Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "inLanguage": "en", "url": "https://moduvilla.com/pergola-4s-pro-series", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "Product", "position": 1, "name": "Pergola 4S Pro — 3 × 3 m", "description": "Pergola 4S Pro — 3 × 3 m. Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "image": "https://moduvilla.com/pergola-4s-pro-series-1.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/pergola-4s-pro-3x3"}, {"@type": "Product", "position": 2, "name": "Pergola 4S Pro — 3 × 4 m", "description": "Pergola 4S Pro — 3 × 4 m. Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "image": "https://moduvilla.com/pergola-4s-pro-series-2.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/pergola-4s-pro-3x4"}, {"@type": "Product", "position": 3, "name": "Pergola 4S Pro — 3 × 6 m", "description": "Pergola 4S Pro — 3 × 6 m. Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "image": "https://moduvilla.com/pergola-4s-pro-series-3.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/pergola-4s-pro-3x6"}, {"@type": "Product", "position": 4, "name": "Pergola 4S Pro — 4 × 4 m", "description": "Pergola 4S Pro — 4 × 4 m. Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "image": "https://moduvilla.com/pergola-4s-pro-series-4.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/pergola-4s-pro-4x4"}, {"@type": "Product", "position": 5, "name": "Pergola 4S Pro — 4 × 6 m", "description": "Pergola 4S Pro — 4 × 6 m. Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "image": "https://moduvilla.com/pergola-4s-pro-series-5.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/pergola-4s-pro-4x6"}, {"@type": "Product", "position": 6, "name": "Pergola 4S Pro — 4 × 8 m", "description": "Pergola 4S Pro — 4 × 8 m. Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.", "image": "https://moduvilla.com/pergola-4s-pro-series-6.jpg", "brand": {"@type": "Brand", "name": "YAODENIGUAN"}, "url": "https://moduvilla.com/products/pergola-4s-pro-4x8"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Pergola 4S Pro — AluVilla Flagship Smart Pergola | YAODENIGUAN",
+  "description": "Factory-direct AluVilla Pergola 4S Pro — flagship smart aluminum pergola with motorized louvered roof, Starry Sky LED ceiling, fully bespoke dimensions, colors and finishes, remote, App and smart-home control. MOQ 1 set.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/pergola-4s-pro-series"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -686,8 +695,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/pergola-4s-pro-series"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/pergola-4s-pro-series"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){
