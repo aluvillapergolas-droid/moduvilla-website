@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/mobile-double-toilet-series?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/mobile-double-toilet-series?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/mobile-double-toilet-series">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mobile Double Toilet Series — 01 / 02 / 03 / 01 Pro / 02 Pro / 03 Pro | YAODENIGUAN","description":"Mobile Double Toilet Series. Six models (01 / 02 / 03 / 01 Pro / 02 Pro / 03 Pro) — specifications to be confirmed. Contact us for the latest catalog and quotation.","inLanguage":"en","url":"https://moduvilla.com/mobile-double-toilet-series","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Single-Cabin Mobile Toilet","description":"Single-Cabin Mobile Toilet. Factory-direct portable mobile toilets — single-cabin, multi-stall and trailer-mounted units with corrosion-resistant steel and panel frames, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/mobile-double-toilet-01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/single-cabin-mobile-toilet"},{"@type":"Product","position":2,"name":"Multi-Stall Mobile Toilet","description":"Multi-Stall Mobile Toilet. Factory-direct portable mobile toilets — single-cabin, multi-stall and trailer-mounted units with corrosion-resistant steel and panel frames, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/mobile-double-toilet-02.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/multi-stall-mobile-toilet"},{"@type":"Product","position":3,"name":"Trailer-Mounted Mobile Toilet","description":"Trailer-Mounted Mobile Toilet. Factory-direct portable mobile toilets — single-cabin, multi-stall and trailer-mounted units with corrosion-resistant steel and panel frames, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/mobile-double-toilet-03.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/trailer-mounted-mobile-toilet"},{"@type":"Product","position":4,"name":"Steel-Frame Mobile Toilet","description":"Steel-Frame Mobile Toilet. Factory-direct portable mobile toilets — single-cabin, multi-stall and trailer-mounted units with corrosion-resistant steel and panel frames, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/mobile-double-toilet-01pro.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/steel-frame-mobile-toilet"},{"@type":"Product","position":5,"name":"Panel-Built Mobile Toilet","description":"Panel-Built Mobile Toilet. Factory-direct portable mobile toilets — single-cabin, multi-stall and trailer-mounted units with corrosion-resistant steel and panel frames, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/mobile-double-toilet-02pro.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/panel-built-mobile-toilet"},{"@type":"Product","position":6,"name":"Custom-Layout Mobile Toilet","description":"Custom-Layout Mobile Toilet. Factory-direct portable mobile toilets — single-cabin, multi-stall and trailer-mounted units with corrosion-resistant steel and panel frames, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/mobile-double-toilet-03pro.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/custom-layout-mobile-toilet"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Mobile Double Toilet Series — 01 / 02 / 03 / 01 Pro / 02 Pro / 03 Pro | YAODENIGUAN",
+  "description": "Mobile Double Toilet Series. Six models (01 / 02 / 03 / 01 Pro / 02 Pro / 03 Pro) — specifications to be confirmed. Contact us for the latest catalog and quotation.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/mobile-double-toilet-series"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -740,8 +749,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/mobile-double-toilet-series"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/mobile-double-toilet-series"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

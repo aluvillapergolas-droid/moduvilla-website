@@ -23,7 +23,16 @@
 <meta property="og:image" content="https://moduvilla.com/product-covecore-stainless-steel-outdoor-kitchen-module.jpg">
 <meta id="seo-og-img-alt" property="og:image:alt" content="Outdoor Kitchen 3Pro by CoveCore — Pro version of the modular outdoor kitchen range in six configurations: single-module">
 <meta id="seo-og-locale" property="og:locale" content="en_US">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Outdoor Kitchen 3Pro | Outdoor Kitchen Systems | CoveCore","description":"Outdoor Kitchen 3Pro by CoveCore — Pro version of the modular outdoor kitchen range in six configurations: single-module, multi-module, L-shaped, island, straight-run, and grill & sink. Weather-resistant cabinet frames and countertops, custom sizes, MOQ 1 set. Detailed Pro specifications to be confirmed.","inLanguage":"en","url":"https://moduvilla.com/outdoor-kitchen-3pro","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Single-Module Outdoor Kitchen","description":"Single-Module Outdoor Kitchen. Factory-direct modular outdoor kitchen systems — single and multi-module layouts, weather-resistant frames and countertops, cutouts for grill, sink, storage and refrigerator, MOQ 1 set.","image":"https://moduvilla.com/outdoor-kitchen-3pro-single-module.jpg","brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com/products/outdoor-kitchen-3pro-single-module"},{"@type":"Product","position":2,"name":"Multi-Module Outdoor Kitchen","description":"Multi-Module Outdoor Kitchen. Factory-direct modular outdoor kitchen systems — single and multi-module layouts, weather-resistant frames and countertops, cutouts for grill, sink, storage and refrigerator, MOQ 1 set.","image":"https://moduvilla.com/outdoor-kitchen-3pro-multi-module.jpg","brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com/products/outdoor-kitchen-3pro-multi-module"},{"@type":"Product","position":3,"name":"L-Shaped Outdoor Kitchen","description":"L-Shaped Outdoor Kitchen. Factory-direct modular outdoor kitchen systems — single and multi-module layouts, weather-resistant frames and countertops, cutouts for grill, sink, storage and refrigerator, MOQ 1 set.","image":"https://moduvilla.com/outdoor-kitchen-3pro-l-shaped.jpg","brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com/products/outdoor-kitchen-3pro-l-shaped"},{"@type":"Product","position":4,"name":"Island Outdoor Kitchen","description":"Island Outdoor Kitchen. Factory-direct modular outdoor kitchen systems — single and multi-module layouts, weather-resistant frames and countertops, cutouts for grill, sink, storage and refrigerator, MOQ 1 set.","image":"https://moduvilla.com/outdoor-kitchen-3pro-island.jpg","brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com/products/outdoor-kitchen-3pro-island"},{"@type":"Product","position":5,"name":"Straight-Run Outdoor Kitchen","description":"Straight-Run Outdoor Kitchen. Factory-direct modular outdoor kitchen systems — single and multi-module layouts, weather-resistant frames and countertops, cutouts for grill, sink, storage and refrigerator, MOQ 1 set.","image":"https://moduvilla.com/outdoor-kitchen-3pro-straight-run.jpg","brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com/products/outdoor-kitchen-3pro-straight-run"},{"@type":"Product","position":6,"name":"Grill & Sink Outdoor Kitchen","description":"Grill & Sink Outdoor Kitchen. Factory-direct modular outdoor kitchen systems — single and multi-module layouts, weather-resistant frames and countertops, cutouts for grill, sink, storage and refrigerator, MOQ 1 set.","image":"https://moduvilla.com/outdoor-kitchen-3pro-grill-sink.jpg","brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com/products/outdoor-kitchen-3pro-grill-sink"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Outdoor Kitchen 3Pro | Outdoor Kitchen Systems | CoveCore",
+  "description": "Outdoor Kitchen 3Pro by CoveCore — Pro version of the modular outdoor kitchen range in six configurations: single-module, multi-module, L-shaped, island, straight-run, and grill & sink. Weather-resistant cabinet frames and countertops, custom sizes, MOQ 1 set. Detailed Pro specifications to be confirmed.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/outdoor-kitchen-3pro"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -694,8 +703,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"CoveCore"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/outdoor-kitchen-3pro"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/outdoor-kitchen-3pro"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

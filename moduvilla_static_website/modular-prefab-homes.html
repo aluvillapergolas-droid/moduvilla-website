@@ -15,7 +15,16 @@
 <link rel="alternate" hreflang="fr" href="https://moduvilla.com/modular-prefab-homes?lang=fr">
 <link rel="alternate" hreflang="ru" href="https://moduvilla.com/modular-prefab-homes?lang=ru">
 <link rel="alternate" hreflang="x-default" href="https://moduvilla.com/modular-prefab-homes">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Modular Prefab Homes: 20FT, 30FT & 40FT Prefabricated Houses | YAODENIGUAN","description":"Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","inLanguage":"en","url":"https://moduvilla.com/modular-prefab-homes","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"20FT Modular House","description":"20FT Modular House. Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/modular-prefab-homes-1.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/20ft-modular-house"},{"@type":"Product","position":2,"name":"30FT Modular House","description":"30FT Modular House. Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/modular-prefab-homes-2.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/30ft-modular-house"},{"@type":"Product","position":3,"name":"40FT Modular House","description":"40FT Modular House. Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/modular-prefab-homes-3.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/40ft-modular-house"},{"@type":"Product","position":4,"name":"Custom-Size Modular House","description":"Custom-Size Modular House. Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/modular-prefab-homes-4.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/custom-size-modular-house"},{"@type":"Product","position":5,"name":"Steel-Frame Modular House","description":"Steel-Frame Modular House. Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/modular-prefab-homes-5.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/steel-frame-modular-house"},{"@type":"Product","position":6,"name":"Wood-Finish Modular House","description":"Wood-Finish Modular House. Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.","image":"https://moduvilla.com/modular-prefab-homes-6.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/wood-finish-modular-house"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Modular Prefab Homes: 20FT, 30FT & 40FT Prefabricated Houses | YAODENIGUAN",
+  "description": "Factory-direct modular prefab homes in 20FT, 30FT, 40FT and custom sizes — steel, aluminum and wood options, 20–35 days lead time, MOQ 1 unit.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/modular-prefab-homes"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -739,8 +748,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/modular-prefab-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/modular-prefab-homes"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){

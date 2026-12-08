@@ -23,7 +23,16 @@
 <meta property="og:image" content="https://moduvilla.com/mobile-office-cabins-hero-1.jpg">
 <meta id="seo-og-img-alt" property="og:image:alt" content="Mobile office cabins for wholesale and project buyers — folding expandable structure with galvanized steel frame and EPS">
 <meta id="seo-og-locale" property="og:locale" content="en_US">
-<script type="application/ld+json" id="ldjson">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mobile Office Cabins | Houses | YAODENIGUAN","description":"Mobile office cabins for wholesale and project buyers — folding expandable structure with galvanized steel frame and EPS insulation, ready-to-use site offices. Factory direct, MOQ from 1 unit.","inLanguage":"en","url":"https://moduvilla.com/mobile-office-cabins","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"Product","position":1,"name":"Mobile Office Cabin — Model A","description":"Mobile Office Cabin — Model A (10FT × 19FT, SKU MVHA-01-01-0001) — a ready-to-use folding site office with galvanized steel frame and EPS insulation panel.","image":"https://moduvilla.com/mobile-office-cabin-a.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/mobile-office-cabin-a"},{"@type":"Product","position":2,"name":"Mobile Office Cabin — Model B","description":"Mobile Office Cabin — Model B (20FT × 19FT, SKU MVH-02-02-0001S) — a ready-to-use folding site office with galvanized steel frame and EPS insulation panel.","image":"https://moduvilla.com/mobile-office-cabin-b.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/mobile-office-cabin-b"},{"@type":"Product","position":3,"name":"Mobile Office Cabin — Model A01","description":"Mobile Office Cabin — Model A01 (30FT × 19FT, SKU MVH-02-03-0001S) — a ready-to-use folding site office with galvanized steel frame and EPS insulation panel.","image":"https://moduvilla.com/mobile-office-cabin-a01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/mobile-office-cabin-a01"},{"@type":"Product","position":4,"name":"Mobile Office Cabin — Model B01","description":"Mobile Office Cabin — Model B01 (40FT × 19FT, SKU MVH-02-04-0001) — a ready-to-use folding site office with galvanized steel frame and EPS insulation panel.","image":"https://moduvilla.com/mobile-office-cabin-b01.jpg","brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com/products/mobile-office-cabin-b01"}]}}</script>
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Mobile Office Cabins | Houses | YAODENIGUAN",
+  "description": "Mobile office cabins for wholesale and project buyers — folding expandable structure with galvanized steel frame and EPS insulation, ready-to-use site offices. Factory direct, MOQ from 1 unit.",
+  "inLanguage": "en",
+  "url": "https://moduvilla.com/mobile-office-cabins"
+}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Inter,Arial,sans-serif;background:#f7f7f8;color:#1e1e22;line-height:1.65}
@@ -748,8 +757,8 @@ function setContactInfo(el,v){el.replaceChildren();v.split("<br>").forEach(funct
 
 function updateJsonLd(){
   var D=UI[curLang]||UI.en;
-  var list=ITEMS.map(function(it,i){return {"@type":"Product","position":i+1,"name":t(it.name),"description":t(it.page_desc),"image":"https://moduvilla.com/"+it.img.replace(/^\.\//,""),"brand":{"@type":"Brand","name":"YAODENIGUAN"},"url":"https://moduvilla.com"+it.canonical_path}});
-  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/mobile-office-cabins"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):""),"mainEntity":{"@type":"ItemList","itemListElement":list}};
+  
+  var data={"@context":"https://schema.org","@type":"CollectionPage","name":D.page_title,"description":D.page_desc,"inLanguage":curLang,"url":"https://moduvilla.com/mobile-office-cabins"+(curLang&&curLang!=="en"?"?lang="+encodeURIComponent(curLang):"")};
   var el=G("ldjson");if(el)el.textContent=JSON.stringify(data);
 }
 function setLang(l){
