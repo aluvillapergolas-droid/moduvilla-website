@@ -138,6 +138,17 @@ a{text-decoration:none;color:inherit}
 .sec{padding:64px 6%;border-top:1px solid #E5E7EB;background:#FFFFFF}
 .sec.gray{background:#F9FAFB}
 .sec-title{font-size:24px;color:#1F2937;margin-bottom:24px;text-align:center}
+.hero{position:relative;height:52vh;min-height:400px;background:#E5E7EB;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 24px;color:#fff;border-bottom:1px solid #e2e2e6}
+.hero-brand{font-size:clamp(18px,2.2vw,30px);font-weight:800;letter-spacing:.12em;margin-bottom:12px}
+.hero h1{font-size:clamp(22px,3vw,42px);max-width:1100px;line-height:1.25}
+.hero-sub{color:#e5e7eb;font-size:clamp(12px,1.3vw,16px);margin-top:12px;max-width:900px}
+.hero-cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;justify-content:center}
+.hero-cta a{padding:12px 24px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.04em}
+.hero-cta .d{background:#fff;color:#111}
+.hero-cta .l{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.7)}
+.head{text-align:center;margin-bottom:36px}
+.head h2{font-size:32px;line-height:1.3;margin-bottom:10px}
+.head p{color:#7a7a82}
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .feat-card{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:16px;padding:24px}
 .feat-card h3{font-size:16px;color:#1F2937;margin-bottom:8px}
@@ -414,36 +425,18 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 </div>
 
 <main>
-  <section class="p-hero" style="display:block;background:#1e3a5f;color:#fff">
-    <style>.p-hero .p-badge{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.3)}.p-hero .p-lead{color:#e5e7eb}.p-hero .tags span{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25)}.p-hero .btn-outline{color:#fff;border-color:rgba(255,255,255,.7);background:transparent}</style>
-    <div class="p-info" style="max-width:920px">
-      <span class="p-badge" id="tBadge">CoveCore • Stainless Steel Outdoor Kitchen • MOQ: 1 Set</span>
-      <h1 id="tH1">CoveCore Outdoor Kitchen</h1>
-      <p class="p-lead" id="tLead">Factory-direct stainless steel outdoor kitchens for patios, backyards, pool decks and hospitality outdoor dining — four series plus premium custom, delivered fully assembled.</p>
-      <div class="tags" id="tTags">
-        <span>4 Series: Mini 4 · Standard 4S · Deluxe 4Pro · Flagship 4ProMax</span>
-        <span>Premium Custom — Made to Order</span>
-        <span>MOQ: 1 set. Lead Time: 20–35 days</span>
-      </div>
-      <div class="cta-row">
-        <a class="btn-primary" id="tCtaWa" href="https://wa.me/8618561790765?text=Hello%20CoveCore%2C%20I%20am%20interested%20in%20CoveCore%20Outdoor%20Kitchen.%20Please%20send%20catalog%20and%20quote." target="_blank" rel="noopener noreferrer">WhatsApp Inquiry</a>
-        <a class="btn-outline" id="tCtaEmail" href="mailto:dasleben@moduvilla.com?subject=Product%20Inquiry:%20CoveCore%20Outdoor%20Kitchen">Email: dasleben@moduvilla.com</a>
-        <a class="btn-outline" id="tCtaForm" href="#inquiry">Quick Quote Form</a>
-      </div>
-    </div>
-  </section>
+<section class="hero" style="background:#1e3a5f;color:#fff">
+  <div class="hero-brand">COVECORE — Outdoor Kitchen</div>
+  <h1 id="tH1">CoveCore Outdoor Kitchen</h1>
+  <p class="hero-sub" id="tLead">Factory-direct stainless steel outdoor kitchens for patios, backyards, pool decks and hospitality outdoor dining — four series plus premium custom, delivered fully assembled.</p>
+  <div class="hero-cta"><a class="d" href="#series">View Series →</a><a class="l" href="#inquiry">Request a Quote</a></div>
+</section>
 
-  <section class="sec">
-    <h2 class="sec-title" id="tSpecsTitle">Specifications</h2>
-    <div class="spec-cols">
-      <table class="spec-table" id="tSpecsA"><tr><td>Series</td><td>Mini 4 · Standard 4S · Deluxe 4Pro · Flagship 4ProMax · Premium Custom</td></tr><tr><td>Sizes</td><td>2200 mm / 2800 mm / 3500 mm / 4080 mm long; 2350 mm high</td></tr><tr><td>Door Type</td><td>Electric Roller Shutter Door or Power Lift-Up Door</td></tr><tr><td>Structure & Finish</td><td>304 stainless steel countertop, ultra-high-strength steel frame, outdoor waterproof design</td></tr><tr><td>Appliances</td><td>Charcoal or gas/charcoal combo grill, range hood, mini bar fridge, induction cooker (by model)</td></tr></table>
-      <table class="spec-table" id="tSpecsB"><tr><td>MOQ</td><td>1 set. Contact us for product catalog</td></tr><tr><td>Production Lead Time</td><td>20–35 days</td></tr><tr><td>Inspection</td><td>Full-process & factory inspection with report; third-party inspection supported</td></tr><tr><td>Price</td><td>Quoted according to specific customization</td></tr><tr><td>Installation</td><td>Installation guide provided. Please visit the <a href="../technology-center">Technology Center</a> to download or browse the relevant installation technical materials.</td></tr></table>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="other-sec">
-      <h3 id="tOtherModels">Outdoor Kitchen Series</h3>
+<section id="series" class="sec gray">
+  <div class="head">
+    <h2 id="tOtherModels">Outdoor Kitchen Series</h2>
+    <p>Four series plus premium custom · Factory direct · MOQ 1 set · Lead time 20–35 days</p>
+  </div>
       <div class="other-grid" id="otherGrid">
         <a class="other-card" href="../outdoor-kitchen-4" data-keep-lang="1"><img src="../outdoor-kitchen-4-series.jpg" alt="Outdoor Kitchen 4 — Mini" loading="lazy" onerror="this.onerror=null;var d=document.createElement('div');d.className='oc-ph';d.textContent='Product Image Ready';this.replaceWith(d);"><div style="font-size:13px;padding:16px"><strong style="font-size:15px">Outdoor Kitchen 4 — Mini</strong><br>Compact and practical; space-saving; basic cooking functions; ideal for small patios, balconies and terraces.<br>Size: 2200 × 930 × 2350 mm<br>Door: Electric Roller Shutter / Power Lift-Up Door<br><span style="color:#1D4ED8">View Series →</span></div></a>
         <a class="other-card" href="../outdoor-kitchen-4s" data-keep-lang="1"><img src="../outdoor-kitchen-4s-series.jpg" alt="Outdoor Kitchen 4S — Standard" loading="lazy" onerror="this.onerror=null;var d=document.createElement('div');d.className='oc-ph';d.textContent='Product Image Ready';this.replaceWith(d);"><div style="font-size:13px;padding:16px"><strong style="font-size:15px">Outdoor Kitchen 4S — Standard</strong><br>Balanced and multifunctional; spacious cooking area; complete appliance configuration; ideal for family gatherings.<br>Size: 2800 × 930 × 2350 mm<br>Door: Electric Roller Shutter / Power Lift-Up Door<br><span style="color:#1D4ED8">View Series →</span></div></a>
@@ -451,25 +444,6 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
         <a class="other-card" href="../outdoor-kitchen-4promax" data-keep-lang="1"><img src="../outdoor-kitchen-4promax-series.jpg" alt="Outdoor Kitchen 4ProMax — Flagship" loading="lazy" onerror="this.onerror=null;var d=document.createElement('div');d.className='oc-ph';d.textContent='Product Image Ready';this.replaceWith(d);"><div style="font-size:13px;padding:16px"><strong style="font-size:15px">Outdoor Kitchen 4ProMax — Flagship</strong><br>Fully equipped flagship; complete kitchen configuration; premium appliances and accessories; ultimate outdoor living experience.<br>Size: 4080 × 950 × 2350 mm<br>Door: Electric Roller Shutter / Power Lift-Up Door<br><span style="color:#1D4ED8">View Series →</span></div></a>
         <a class="other-card" href="outdoor-kitchen-premium-custom.html" data-keep-lang="1"><img src="../outdoor-kitchen-premium-custom-series.jpg" alt="Premium Custom Outdoor Kitchen" loading="lazy" onerror="this.onerror=null;var d=document.createElement('div');d.className='oc-ph';d.textContent='Product Image Ready';this.replaceWith(d);"><div style="font-size:13px;padding:16px"><strong style="font-size:15px">Premium Custom Outdoor Kitchen</strong><br>Made to order for your space<br>Size: Custom<br>Door: Custom<br><span style="color:#1D4ED8">View Details →</span></div></a>
       </div>
-    </div>
-  </section>
-
-  <section class="sec gray">
-    <h2 class="sec-title" id="tHighlightsTitle">Key Highlights</h2>
-    <div class="feat-grid" id="tHighlights"><div class="feat-card"><h3>Factory Direct Supply</h3><p>China factory direct wholesale with MOQ 1 set and 20–35 days production lead time.</p></div><div class="feat-card"><h3>No Assembly Required</h3><p>Factory pre-assembled unit in a reinforced wooden crate — position, level and connect water and electricity.</p></div><div class="feat-card"><h3>Global Certifications & Service</h3><p>CE and other international certifications, with local service teams in Italy, UAE, Australia and Canada.</p></div></div>
-    <section class="sec">
-    <div class="other-sec">
-      <h4 class="pairs-sub" id="tPairsWell">Pairs Well With</h4>
-      <div class="other-grid" id="pairsGrid">
-        <a class="other-card" href="../products/pergola-smart" data-keep-lang="1"><img src="../product-aluvilla-custom-luxury-outdoor-pergola-system.jpg" alt="AluVilla-Smart Pergola" loading="lazy"><div>AluVilla-Smart Pergola</div></a>
-        <a class="other-card" href="../products/container-pool" data-keep-lang="1"><img src="../product-covecore-modular-container-pool-leisure.jpg" alt="CoveCore-Container Pool" loading="lazy"><div>CoveCore-Container Pool</div></a>
-        <a class="other-card" href="../products/mobile-toilet" data-keep-lang="1"><img src="../product-mobile-portable-sanitary-toilet-unit.jpg" alt="Mobile Toilet" loading="lazy"><div>Mobile Toilet</div></a>
-        <a class="other-card" href="../tents/freestanding-arch-storage-tent-ws" data-keep-lang="1"><img src="../tent-arch-hangar.jpg" alt="Freestanding Arch Storage Tent / Ground-Mounted Industrial Shelter (WS-3040 / WS-4060 / WS-5080)" loading="lazy"><div>Freestanding Arch Storage Tent / Ground-Mounted Industrial Shelter (WS-3040 / WS-4060 / WS-5080)</div></a>
-        <a class="other-card" href="../machinery/hydraulic-water-well-drilling-rig-qy500-qy800" data-keep-lang="1"><img src="../mach-skid-steer.jpg" alt="Crawler Full-Hydraulic Water Well &amp; Geological Drilling Rig (QY-500 / QY-800)" loading="lazy"><div>Crawler Full-Hydraulic Water Well &amp; Geological Drilling Rig (QY-500 / QY-800)</div></a>
-      </div>
-    </div>
-  </section>
-
 </section>
 
 <style>.faq-list{max-width:920px;margin:0 auto;text-align:left}.faq-list h3{font-size:19px;margin:30px 0 10px}.faq-list h4{font-size:15px;margin:20px 0 6px}.faq-list p,.faq-list li{font-size:14px;color:#374151}.faq-list ul,.faq-list ol{padding-left:20px;display:grid;gap:8px}</style>
@@ -509,6 +483,7 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 
   <section class="sec" id="inquiry">
     <h2 class="sec-title" id="tFormTitle">Request Quotation — CoveCore Outdoor Kitchen</h2>
+    <p style="text-align:center;color:#6B7280;margin:0 0 24px">China · Factory Direct · MOQ 1 Set · 20–35 Days Lead Time</p>
     <div class="form-box">
       <form onsubmit="sendQuote(event)">
         <div class="fg">
@@ -819,22 +794,9 @@ function applyTranslations(l){
   document.getElementById('tBcHome').textContent = u.bc_home;
   document.getElementById('tBcProducts').textContent = u.bc_products;
   document.getElementById('tBcCurrent').textContent = p.h1;
-  document.getElementById('tBadge').textContent = p.badge;
   document.getElementById('tH1').textContent = p.h1;
   document.getElementById('tLead').textContent = p.lead;
-  document.getElementById('tTags').innerHTML = p.tags.map(t => '<span>' + t + '</span>').join('');
-  var _sp = p.specs, _sh = Math.ceil(_sp.length / 2);
-  var _sr = function(rows){ return rows.map(function(row){ return '<tr><td>' + row[0] + '</td><td>' + row[1] + '</td></tr>'; }).join(''); };
-  document.getElementById('tSpecsA').innerHTML = _sr(_sp.slice(0, _sh));
-  document.getElementById('tSpecsB').innerHTML = _sr(_sp.slice(_sh));
-  document.getElementById('tCtaWa').textContent = u.cta_wa;
-  document.getElementById('tCtaEmail').textContent = u.cta_email;
-  document.getElementById('tCtaForm').textContent = u.cta_form;
-  document.getElementById('tHighlightsTitle').textContent = u.highlights_title;
-  document.getElementById('tSpecsTitle').textContent = u.specs_title;
   document.getElementById('tOtherModels').textContent = u.other_models;
-  document.getElementById('tPairsWell').textContent = u.pairs_well;
-  document.getElementById('tHighlights').innerHTML = p.highlights.map(h => '<div class="feat-card"><h3>' + h[0] + '</h3><p>' + h[1] + '</p></div>').join('');
   document.getElementById('tFormTitle').textContent = p.form_title;
   document.getElementById('tLblName').textContent = u.lbl_name;
   document.getElementById('qName').placeholder = u.ph_name;

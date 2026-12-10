@@ -348,6 +348,14 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
 .opt-card p{font-size:14px;color:#4B5563}
 @media(max-width:960px){.opt-grid{grid-template-columns:1fr}}
 .spec-table tr.cfg-group td{background:#EFF6FF;font-weight:700;color:#1D4ED8}
+.cfg-scroll{overflow-x:auto}
+.cfg-compare{min-width:640px}
+.cfg-compare th{text-align:center;padding:10px 8px;border-bottom:2px solid #E5E7EB;color:#1F2937;font-weight:700;white-space:nowrap}
+.cfg-compare th:first-child{text-align:left;min-width:170px}
+.cfg-compare td{text-align:center}
+.cfg-compare td:first-child{text-align:left;width:auto;min-width:170px}
+.cfg-compare .cfg-cur{background:#EFF6FF}
+.cfg-compare tr.cfg-group td{text-align:left}
 </style>
 <style>
 /* family-11-carousel (2026-11-26): 5 images + 1 video; scoped to .fc-carousel only */
@@ -519,45 +527,48 @@ body[dir=rtl] .fc-count{right:auto;left:10px}
   <section class="sec" id="config">
     <h2 class="sec-title">Detailed Configuration</h2>
     <div class="faq-wrap">
-      <p>Full configuration by item. Yes means included; No means not included on this model.</p>
-      <table class="spec-table">
-        <tr class="cfg-group"><td colspan="2">External Configuration</td></tr>
-        <tr><td>Ultra-high-strength steel structure frame</td><td>Yes</td></tr>
-        <tr><td>Outer Shell (Top / Side Panel)</td><td>Top panel: 304 stainless steel; side panel: aluminium</td></tr>
-        <tr><td>Remote-controlled electric opening &amp; closing door</td><td>Yes</td></tr>
-        <tr><td>Ultra-fast, whisper-quiet actuator (opens in ~30 seconds)</td><td>Yes</td></tr>
-        <tr><td>Lift-up door with integrated back panel and LED light strip</td><td>Yes</td></tr>
-        <tr><td>Outdoor waterproof design</td><td>Yes</td></tr>
-        <tr><td>Special electrical box with leakage protection</td><td>Yes</td></tr>
-        <tr class="cfg-group"><td colspan="2">Internal Configuration</td></tr>
-        <tr><td>Integrated internal water &amp; electricity circuit</td><td>Yes</td></tr>
-        <tr><td>Inner wall panel</td><td>Metal aluminium honeycomb inner wall panel</td></tr>
-        <tr><td>Stain-resistant coating on interior wall panels</td><td>Yes</td></tr>
-        <tr><td>Downlight lighting</td><td>Yes</td></tr>
-        <tr><td>Ambient light strip lighting</td><td>No</td></tr>
-        <tr><td>Aluminium alloy storage rack</td><td>No</td></tr>
-        <tr><td>Socket system</td><td>Standard outlet</td></tr>
-        <tr><td>Mirror-style deluxe switch socket</td><td>Yes</td></tr>
-        <tr class="cfg-group"><td colspan="2">Cabinet</td></tr>
-        <tr><td>Operating countertop</td><td>304 stainless steel countertop</td></tr>
-        <tr><td>Sink</td><td>Integrated 304 stainless steel sink 4050</td></tr>
-        <tr><td>Sink cover (increases countertop space)</td><td>Yes</td></tr>
-        <tr><td>Inner water retaining design on countertop</td><td>Yes</td></tr>
-        <tr><td>Pull-out faucet</td><td>Yes</td></tr>
-        <tr><td>304 stainless steel base cabinet</td><td>Yes</td></tr>
-        <tr><td>Cabinet hardware</td><td>Blum</td></tr>
-        <tr><td>Reserved socket in base cabinet</td><td>Yes</td></tr>
-        <tr><td>Base cabinet interior features</td><td>No</td></tr>
-        <tr><td>304 stainless steel wall cabinet</td><td>No</td></tr>
-        <tr><td>Integrated lifting pull-out basket in wall cabinet</td><td>No</td></tr>
-        <tr><td>Range hood</td><td>Yes</td></tr>
-        <tr class="cfg-group"><td colspan="2">Electrical Appliances</td></tr>
-        <tr><td>Barbecue grill</td><td>High-quality cold-rolled steel charcoal grill</td></tr>
-        <tr><td>Mini bar fridge</td><td>Yes</td></tr>
-        <tr><td>Built-in countertop induction cooker</td><td>No</td></tr>
-        <tr><td>Built-in Bluetooth speaker</td><td>No</td></tr>
-        <tr><td>TV bracket</td><td>No</td></tr>
+      <p>Compare all four series side by side. ✔ means included; ✘ means not included. The highlighted column is this model.</p>
+      <div class="cfg-scroll">
+      <table class="spec-table cfg-compare">
+        <tr><th scope="col">Configuration</th><th scope="col" class="cfg-cur">covecore 4</th><th scope="col">covecore 4S</th><th scope="col">covecore 4Pro</th><th scope="col">covecore 4ProMax</th></tr>
+        <tr class="cfg-group"><td colspan="5">External Configuration</td></tr>
+        <tr><td>Ultra-high-strength steel structure frame</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Outer Shell (Top / Side Panel)</td><td class="cfg-cur">Top panel: 304 stainless steel; side panel: aluminium</td><td>Top panel: 304 stainless steel; side panel: 304 stainless steel</td><td>Top panel: 304 stainless steel; side panel: 304 stainless steel</td><td>Top panel: 304 stainless steel; side panel: 304 stainless steel</td></tr>
+        <tr><td>Remote-controlled electric opening &amp; closing door</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Ultra-fast, whisper-quiet actuator (opens in ~30 seconds)</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Lift-up door with integrated back panel and LED light strip</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Outdoor waterproof design</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Special electrical box with leakage protection</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr class="cfg-group"><td colspan="5">Internal Configuration</td></tr>
+        <tr><td>Integrated internal water &amp; electricity circuit</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Inner wall panel</td><td class="cfg-cur">Metal aluminium honeycomb inner wall panel</td><td>Metal aluminium honeycomb inner wall panel</td><td>304 stainless steel honeycomb inner wall panel</td><td>Metal aluminium honeycomb inner wall panel</td></tr>
+        <tr><td>Stain-resistant coating on interior wall panels</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Downlight lighting</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Ambient light strip lighting</td><td class="cfg-cur">✘</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Aluminium alloy storage rack</td><td class="cfg-cur">✘</td><td>With backlight</td><td>With backlight</td><td>With backlight</td></tr>
+        <tr><td>Socket system</td><td class="cfg-cur">Standard outlet</td><td>Track socket</td><td>Track socket</td><td>Pop-up outlet</td></tr>
+        <tr><td>Mirror-style deluxe switch socket</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr class="cfg-group"><td colspan="5">Cabinet</td></tr>
+        <tr><td>Operating countertop</td><td class="cfg-cur">304 stainless steel countertop</td><td>304 stainless steel composite countertop</td><td>304 stainless steel countertop</td><td>304 stainless steel countertop</td></tr>
+        <tr><td>Sink</td><td class="cfg-cur">Integrated 304 stainless steel sink 4050</td><td>Integrated 304 stainless steel sink 4050</td><td>Integrated 304 stainless steel sink 4060</td><td>Integrated 304 stainless steel sink 4060</td></tr>
+        <tr><td>Sink cover (increases countertop space)</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Inner water retaining design on countertop</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Pull-out faucet</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>304 stainless steel base cabinet</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Cabinet hardware</td><td class="cfg-cur">Blum</td><td>Blum</td><td>Blum</td><td>Blum</td></tr>
+        <tr><td>Reserved socket in base cabinet</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Base cabinet interior features</td><td class="cfg-cur">✘</td><td>Drawers and shelving</td><td>Drawers, shelving and pull-out basket</td><td>Drawers, shelving, pull-out basket and built-in trash bin</td></tr>
+        <tr><td>304 stainless steel wall cabinet</td><td class="cfg-cur">✘</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Integrated lifting pull-out basket in wall cabinet</td><td class="cfg-cur">✘</td><td>✘</td><td>✘</td><td>✔</td></tr>
+        <tr><td>Range hood</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr class="cfg-group"><td colspan="5">Electrical Appliances</td></tr>
+        <tr><td>Barbecue grill</td><td class="cfg-cur">High-quality cold-rolled steel charcoal grill</td><td>Full 304 stainless steel charcoal grill 851 × 455 mm</td><td>4-burner full 304 stainless steel gas/charcoal combo grill 910 × 565 mm</td><td>6-burner full 304 stainless steel gas/charcoal combo grill 1100 × 576 mm</td></tr>
+        <tr><td>Mini bar fridge</td><td class="cfg-cur">✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Built-in countertop induction cooker</td><td class="cfg-cur">✘</td><td>✘</td><td>✔</td><td>✔</td></tr>
+        <tr><td>Built-in Bluetooth speaker</td><td class="cfg-cur">✘</td><td>✘</td><td>✔</td><td>✔</td></tr>
+        <tr><td>TV bracket</td><td class="cfg-cur">✘</td><td>✘</td><td>✔</td><td>✔</td></tr>
       </table>
+    </div>
     </div>
   </section>
   <section class="sec gray">
@@ -586,6 +597,7 @@ body[dir=rtl] .fc-count{right:auto;left:10px}
         <a class="other-card" href="../products/outdoor-kitchen-4-plus-charcoal-grey" data-keep-lang="1"><div>covecore 4+ Charcoal Grey Outdoor Kitchen · 2200 × 930 × 2350 mm · Power Lift-Up Door</div></a>
         <a class="other-card" href="../products/outdoor-kitchen-4-plus-jet-black" data-keep-lang="1"><div>covecore 4+ Jet Black Outdoor Kitchen · 2200 × 930 × 2350 mm · Power Lift-Up Door</div></a>
         <a class="other-card" href="../products/outdoor-kitchen-premium-custom" data-keep-lang="1"><div>Premium Custom Outdoor Kitchen · Made to order</div></a>
+      </div>
       <h4 class="pairs-sub" id="tPairsWell">Pairs Well With</h4>
       <div class="other-grid" id="pairsGrid">
         <a class="other-card" href="../products/modular-house" data-keep-lang="1"><img src="../product-modular-house-prefabricated-villa-moduvilla.jpg" alt="Modular House" loading="lazy"><div>Modular House</div></a>
