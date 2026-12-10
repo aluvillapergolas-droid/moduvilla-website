@@ -611,7 +611,40 @@ header nav .nav-drop-menu a{font-size:14px;color:#44403c}
         </div>
       </article>
     </div>
-  
+
+<!-- mv-series-details -->
+<style>/* mv-series-details */
+.mv-series-details{max-width:1200px;margin:0 auto;padding:0 16px}
+.mv-series-details>h3{font-size:15px;font-weight:700;color:#1F2937;margin:0 0 14px;text-align:center}
+.mv-series-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mv-series-card{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.mv-series-card h3{font-size:19px;line-height:1.4;color:#1F2937;margin:0}
+.mv-series-card h3 a{color:#1F2937;text-decoration:none}
+.mv-series-card h3 a:hover{color:#1D4ED8}
+.mv-series-card p{font-size:14px;line-height:1.6;color:#6B7280;margin:0;flex:1}
+.mv-series-card .show-btn{align-self:flex-start}
+@media(max-width:1000px){.mv-series-grid{grid-template-columns:1fr}}
+</style>
+<div class="mv-series-details">
+  <h3 data-i="series_details_title">Series Details</h3>
+  <div class="mv-series-grid">
+    <article class="mv-series-card">
+      <h3><a href="./products/flatbed-trailer" data-i="series_flatbed_name">Flatbed Trailer</a></h3>
+      <p data-i="series_flatbed_spec">20FT, 30FT and retractable-deck models · Galvanized steel chassis</p>
+      <a class="show-btn" href="./products/flatbed-trailer" data-i="series_view_details">View Details →</a>
+    </article>
+    <article class="mv-series-card">
+      <h3><a href="./products/fence-utility-trailer" data-i="series_fence_name">Fence Utility Trailer</a></h3>
+      <p data-i="series_fence_spec">Mesh-side utility trailer · Tandem axle, rear gate/ramp</p>
+      <a class="show-btn" href="./products/fence-utility-trailer" data-i="series_view_details">View Details →</a>
+    </article>
+    <article class="mv-series-card">
+      <h3><a href="./products/car-hauler-trailer" data-i="series_car_name">Car Hauler Trailer</a></h3>
+      <p data-i="series_car_spec">Checker-plate aluminum deck · Hydraulic rear ramp, triple axle</p>
+      <a class="show-btn" href="./products/car-hauler-trailer" data-i="series_view_details">View Details →</a>
+    </article>
+  </div>
+</div>
 
 <!-- mv-explore-row -->
 <style>/* mv-explore-row */
@@ -892,6 +925,14 @@ var UI={
     show_car_f1:"Anti-slip checker-plate aluminum deck",
     show_car_f2:"Hydraulic or removable rear ramp; triple axle",
     show_car_f3:"Full-length tie-down chains and anchor points",
+    series_details_title:"Series Details",
+    series_flatbed_name:"Flatbed Trailer",
+    series_fence_name:"Fence Utility Trailer",
+    series_car_name:"Car Hauler Trailer",
+    series_flatbed_spec:"20FT, 30FT and retractable-deck models · Galvanized steel chassis",
+    series_fence_spec:"Mesh-side utility trailer · Tandem axle, rear gate/ramp",
+    series_car_spec:"Checker-plate aluminum deck · Hydraulic rear ramp, triple axle",
+    series_view_details:"View Details →",
     
     factory_title:"Trailer R&D, Manufacturing & Global Sales",factory_desc2:"12 Trailer Models · ADR-Certified Axles · Hot-Dip Galvanized Anti-Rust Body · Professional Supply for Bulk & Dealership Projects",
     form_title:"Request a Manufacturer Quotation",form_sub:"Professional pricing and solutions for global dealerships & bulk procurement projects. We respond via WhatsApp / Email within 24 hours.",
